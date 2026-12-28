@@ -64,7 +64,6 @@ async def initialize_app():
     
     try:
         apply_saved_theme()
-        sim.DATA_DIR = "."
         
         status_el.innerHTML = "Step 1/5: Loading CSV Files"
         await asyncio.sleep(0.1)
@@ -1906,13 +1905,13 @@ def render_bulk_spreadsheet(event=None):
     team_ranks_elo = {t[0]: i+1 for i, t in enumerate(sorted_teams_elo)}
     
     # 2. Pre-calculate Global Ranks for the POWER RANKING (Hybrid) Sleeper Index
+    w = sim.sync_engine_settings_from_ui()
     def get_hybrid(team):
         elo = sim.TEAM_STATS.get(team, {}).get('elo', 1200)
         ovr = sim.TEAM_TALENT.get(team, {}).get('talent_score', 0)
         if ovr > 0:
-            overall_rating_z_score = (ovr - 70.0) / 8.0
-            talent_elo = 1500.0 + (overall_rating_z_score * 200.0)
-            return (elo * 0.60) + (talent_elo * 0.40)
+            talent_elo = sim.get_talent_elo(ovr)
+            return (elo * w) + (talent_elo * (1.0 - w))
         return elo
         
     sorted_teams_hybrid = sorted(sim.TEAM_STATS.keys(), key=lambda t: get_hybrid(t), reverse=True)
@@ -2087,9 +2086,9 @@ def load_data_view(event=None):
         ovr = fmt('talent_score')
 
         if ovr > 0:
-            overall_rating_z_score = (ovr - 70.0) / 8.0
-            talent_elo_rating = 1500.0 + (overall_rating_z_score * 200.0)
-            hybrid = (elo * 0.60) + (talent_elo_rating * 0.40)
+            w = sim.sync_engine_settings_from_ui()
+            talent_elo_rating = sim.get_talent_elo(talent.get('talent_score', ovr))
+            hybrid = (elo * w) + (talent_elo_rating * (1.0 - w))
         else:
             hybrid = elo
 
@@ -2161,7 +2160,7 @@ def load_data_view(event=None):
                 {get_th("name", "Team")}
                 {get_th("fifa_rank", "FIFA", "var(--text-light)", "Official FIFA World Ranking")}
                 {get_th("elo", "Elo")}
-                {get_th("hybrid", "Power Rating", "var(--accent-gold)", "60% Elo / 40% Squad OVR")}
+                {get_th("hybrid", "Power Rating", "var(--accent-gold)", f"{int(round(w*100))}% Elo / {int(round((1-w)*100))}% Squad OVR")}
                 {get_th("ovr", "OVR", "var(--accent-blue)", "Overall Squad Rating")}
                 {get_th("att", "ATT", "var(--accent-green)")}
                 {get_th("mid", "MID", "var(--accent-green)")}
@@ -2931,7 +2930,8 @@ async def plot_style_map(event):
 
     wc_only = js.document.getElementById("hist-filter-wc").checked
     sorted_teams = sorted(sim.TEAM_STATS.items(), key=lambda x: x[1]['elo'], reverse=True)
-    teams_to_plot = [t for t in sorted_teams if t[0] in sim.WC_TEAMS] if wc_only else sorted_teams[:48]
+    wc_slugs = {sim.get_slug(w) for w in sim.WC_TEAMS}
+    teams_to_plot = [t for t in sorted_teams if t[0] in wc_slugs] if wc_only else sorted_teams[:48]
 
     mean_gf = np.mean([s.get('adj_gf', 1.25) for t, s in teams_to_plot])
     mean_ga = np.mean([s.get('adj_ga', 1.25) for t, s in teams_to_plot])

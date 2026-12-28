@@ -1738,9 +1738,14 @@
         files = ["main.py", "simulation_engine.py", "analysis.py"]
 
         [[fetch]]
-        from = "data"
-        files = ["results.csv", "goalscorers.csv", "former_names.csv", "Formations.csv", "Player_Data.csv",
-        "possible_matchups.tsv", "Official_Rosters.tsv"]
+        from = "data/core"
+        to_folder = "data/core"
+        files = ["results.csv", "goalscorers.csv", "shootouts.csv", "former_names.csv", "possible_matchups.tsv"]
+
+        [[fetch]]
+        from = "data/wc2026"
+        to_folder = "data/wc2026"
+        files = ["Formations.csv", "Player_Data.csv", "Official_Rosters.tsv"]
     </py-config>
 
     <py-script src="./main.py"></py-script>

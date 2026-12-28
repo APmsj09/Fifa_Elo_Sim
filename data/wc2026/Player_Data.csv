@@ -386,7 +386,7 @@ Argentina,66,67,Adrián Martínez,33,ST,Racing Club,12-2028,€41K,€278M - €
 Argentina,66,74,Enzo Díaz,30,DL,São Paulo,12-2028,€13K,€5M - €10M,No
 Argentina,66,73,Gianluca Prestianni,19,"AMR, AML",Benfica,06-2029,€23K,€34M - €64M,No
 Argentina,66,-,Cristian Espinoza,30,AMR,Nashville,12-2028,€33K,€4M - €8M,No
-Argentina,70,-,Gonzalo Montiel,29,AMR,River Plate,12-2028,€33K,€4M - €8M,No
+Argentina,70,-,Gonzalo Montiel,29,DR,River Plate,12-2028,€33K,€4M - €8M,No
 Brazil,89,91,Alisson,33,GK,Liverpool,06-2027,€272K,€278M - €521M,Yes
 Brazil,89,89,Raphinha,28,"AMR, AML",Barcelona,06-2028,€280K,€64M - €120M,Yes
 Brazil,89,95,Vinícius Júnior,25,AML,Real Madrid,06-2027,€399K,€85M - €160M,Yes
@@ -540,7 +540,7 @@ England,72,80,Marcus Tavernier,"AMR, AML, AMC",26,Bournemouth,06-2029,€87K,€
 England,72,83,Ross Barkley,32,"DM, MC",Aston Villa,06-2026,€104K,€278M - €521M,No
 England,72,77,James Trafford,23,"GK",Manchester City,06-2026,€104K,€278M - €521M,No
 England,70,76,Jarell Quansah,23,"CB",Bayer Leverkusen,06-2026,€104K,€278M - €521M,No
-England,74,79,Djed Spence,25,"CB",Tottenham Hotspur F.C.,06-2026,€104K,€278M - €521M,No
+England,74,79,Djed Spence,25,"DR, DL",Tottenham Hotspur F.C.,06-2026,€104K,€278M - €521M,No
 Colombia,85,85,Luis Díaz,28,AML,FC Bayern,06-2029,€268K,€103M - €193M,Yes
 Colombia,76,79,Luis Suárez,28,ST,Sporting CP,06-2030,€48K,€64M - €120M,Likely
 Colombia,77,77,Davinson Sánchez,29,DC,Galatasaray,06-2029,€120K,€34M - €64M,Yes
@@ -2340,7 +2340,7 @@ Uzbekistan,56,56,Umarbek Eshmurodov,33,Nasaf,DC,12-2025,€5K,€194K - €363K,
 Uzbekistan,55,70,Abdurauf Bo'riev,23,Paxtakor,"DM, MC",12-2026,€4K,€592K - €1M,TBD
 Uzbekistan,55,58,Xurshid G'iyosov,30,Neftchi Farg'ona,AML,12-2026,€4K,€352K - €660K,No
 Uzbekistan,55,68,Umarali Rahmonaliyev,22,Sabah FK,MC,06-2028,€3K,€1M - €2M,Likely
-Uzbekistan,62,64,Otabek Shukurov,29,"DM, MC",Baniyas,06-2027,€7,500,€1.5M - €3.2M,Yes
+Uzbekistan,62,64,Otabek Shukurov,29,"DM, MC",Baniyas,06-2027,€7500,€1.5M - €3.2M,Yes
 Uzbekistan,55,60,Abdulla Abdullayev,28,Dibba FC,"DM, MC",06-2026,€16K,€3M - €6M,Likely
 Uzbekistan,55,64,Ruslanbek Jiyanov,24,Navbahor,"AMR, ST",12-2026,€4K,€373K - €699K,No
 Uzbekistan,55,63,Jasur Yaxshiboyev,28,Lokomotiv Toshkent,"AMR, ST",12-2026,€3K,€352K - €660K,No
@@ -2348,7 +2348,6 @@ Uzbekistan,55,58,Oybek Bozorov,28,Paxtakor,AML,12-2027,€4K,€320K - €600K,N
 Uzbekistan,55,58,Hojimat Erkinov,24,Paxtakor,AML,12-2026,€4K,€320K - €600K,Likely
 Uzbekistan,55,68,Diyor Xolmatov,23,Navbahor,"MC, AMC",12-2026,€4K,€491K - €920K,Likely
 Uzbekistan,55,57,Rustamjon Ashurmatov,29,Esteghlal,DC,06-2027,€4K,€715K - €1M,Yes
-Uzbekistan,55,60,Azizjon G'aniev,27,Al-Bataeh,"DM, MC",06-2027,€16K,€3M - €6M,Likely
 Uzbekistan,55,58,Anvarjon Hojimirzaev,31,Dinamo Samarqand,"AMR, ST",12-2025,€4K,€272K - €510K,No
 Uzbekistan,54,60,Shohboz Umarov,26,Bunyodkor,"AMR, AML",12-2026,€4K,€385K - €723K,No
 Uzbekistan,54,65,Ibrohimhalil Yo'ldoshev,24,Neftchi Farg'ona,"DL, WBL",12-2026,€4K,€314K - €588K,Likely
@@ -2364,9 +2363,9 @@ Uzbekistan,53,63,Jasurbek Jaloliddinov,23,So'g'diyona,"MC, AMC",12-2026,€3K,�
 Uzbekistan,53,-,Muhammadali O'rinboyev,20,Royal Antwerp,AMR,06-2029,€3K,€3M - €5M,No
 Uzbekistan,53,58,Abrorbek Ismoilov,27,Neftchi Farg'ona,"MR, AMC",12-2026,€3K,€225K - €422K,No
 Uzbekistan,53,-,Zafarmurod Abdurahmatov,22,Nasaf,"DR, WBR",12-2027,€4K,€390K - €731K,Likely
-Uzbekistan,66,72,Oston Urunov,25,"AMR, AML, AMC",Persepolis,06-2027,€6,000,€2.5M - €5M,Yes
-Uzbekistan,55,58,Azizbek Amonov,28,ST,Dinamo Samarqand,12-2027,€1,200,€200K - €450K,Yes
-Uzbekistan,60,63,Azizjon Ganiev,28,"DM, MC",Al-Bataeh,06-2027,€5,000,€800K - €1.7M,Yes
+Uzbekistan,66,72,Oston Urunov,25,"AMR, AML, AMC",Persepolis,06-2027,€6000,€2.5M - €5M,Yes
+Uzbekistan,55,58,Azizbek Amonov,28,ST,Dinamo Samarqand,12-2027,€1200,€200K - €450K,Yes
+Uzbekistan,60,63,Azizjon Ganiev,28,"DM, MC",Al-Bataeh,06-2027,€5000,€800K - €1.7M,Yes
 Ivory Coast,79,79,Evan N'Dicka,26,AS Roma,DC,06-2028,€99K,€41M - €77M,Yes
 Ivory Coast,75,83,Amad,23,Man United,"WBR, AMR, AMC",06-2030,€116K,€58M - €109M,Yes
 Ivory Coast,75,-,Yan Diomandé,19,RB Leipzig,"AMR, AML",06-2030,€48K,€78M - €146M,Likely
@@ -2490,7 +2489,7 @@ Egypt,58,63,Mahmoud Gad,27,Pyramids,GK,06-2030,€4K,€1M - €2M,TBD
 Egypt,58,68,Omar Kamal,32,Al-Ahly,"DR, WBR",06-2027,€174,€1M - €2M,TBD
 Egypt,58,68,Amr El Soleya,35,C. Cleopatra,"DM, MC",07-2026,€3K,€278M - €521M,No
 Egypt,58,64,Oufa,29,National Bank,ST,06-2028,€7K,€2M - €3M,No
-Egypt,58,58,Mostafa Ziko,29,"DR, DM",Pyramids,2028,£5000,€400K - €800K,Yes
+Egypt,58,58,Mostafa Ziko,29,"AML, AMC",Pyramids,2028,£5000,€400K - €800K,Yes
 Jordan,75,75,Musa Al-Tamari,28,Rennes,AMR,06-2028,€16K,€5M - €9M,Yes
 Jordan,68,71,Yazan Al-Arab,29,FC Seoul,DC,12-2026,€5K,€769K - €1M,Yes
 Jordan,60,65,Tammer Bany,22,West Brom,"AMC, ST",06-2028,€7K,€3M - €5M,Likely
@@ -2844,7 +2843,6 @@ Iraq,54,57,Faisal Jassim,34,Al-Mina'a,DR,06-2026,€268,€278M - €521M,No
 Iraq,54,57,Mohammed Hameed,32,Al-Karma,GK,07-2026,€253,€278M - €521M,No
 Iraq,54,57,Mahdi Kamel,30,Zakho SC,MC,06-2026,€835,€46K - €86K,No
 Iraq,57,64,Danilo Al-Saed,26,BK Häcken,AML,12-2028,€3K,€410K - €768K,No
-Iraq,53,55,Frans Putros,32,Persib,"DR, DC",07-2026,€501,€278M - €521M,Yes
 Iraq,58,61,Bassam Shakir,26,Al-Shorta,AMR,06-2026,€631,€24K - €45K,No
 Iraq,55,58,Akam Hashem,27,Al-Zawra'a,DC,06-2026,€1K,€97K - €181K,Yes
 Iraq,55,54,Marwan Hussein,33,Newroz,ST,07-2027,€2K,€278M - €521M,No
@@ -2861,12 +2859,12 @@ Iraq,56,60,Kadhim Raad Hatem,22,Al-Zawra'a,DR,07-2027,€892,€103K - €193K,N
 Iraq,55,55,Sherko Kareem,29,Zakho SC,ST,07-2026,€1K,€75K - €141K,No
 Iraq,55,60,Ahmed Yasin,34,Örebro SK,"AMR, AML",11-2026,€807,€278M - €521M,No
 Iraq,60,60,Ahmed Qasem,22,Nashville SC,"AMR, AML, AMC",11-2026,€807,€278M - €521M,No
-Iraq,58,68,Youssef Amyn,22,AEK Larnaca,"AML, AMR",06-2028,€1,500,€700K - €1.5M,Yes
+Iraq,58,68,Youssef Amyn,22,AEK Larnaca,"AML, AMR",06-2028,€1500,€700K - €1.5M,Yes
 Iraq,53,56,Zaid Ismail,24,Al-Talaba,MC,06-2028,€600,€50K - €130K,Yes
-Iraq,53,53,Rebin Sulaka,34,Port FC,DC,05-2027,€1,200,€40K - €90K,Yes
+Iraq,53,53,Rebin Sulaka,34,Port FC,DC,05-2027,€1200,€40K - €90K,Yes
 Iraq,53,54,Manaf Younis,29,Al-Shorta,DC,06-2027,€950,€120K - €280K,Yes
-Iraq,53,53,Frans Putros,32,Port FC,"DR, DC",05-2027,€1,400,€100K - €220K,Yes
-Iraq,56,64,Mustafa Saadoon,25,Al-Shorta,"DR, WBR",06-2027,€1,200,€300K - €650K,Yes
+Iraq,53,53,Frans Putros,32,Port FC,"DR, DC",05-2027,€1400,€100K - €220K,Yes
+Iraq,56,64,Mustafa Saadoon,25,Al-Shorta,"DR, WBR",06-2027,€1200,€300K - €650K,Yes
 Tunisia,69,73,Ellyes Skhiri,30,E. Frankfurt,"DM, MC",06-2027,€67K,€10M - €19M,Yes
 Tunisia,69,70,Rani Khedira,31,Union Berlin,"DM, MC",06-2027,€38K,€7M - €12M,No
 Tunisia,66,72,Montassar Talbi,27,Lorient,DC,06-2027,€20K,€5M - €10M,Yes

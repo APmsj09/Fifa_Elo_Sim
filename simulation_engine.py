@@ -186,7 +186,7 @@ def load_r32_combinations():
     global R32_LOOKUP
     R32_LOOKUP = {}
     try:
-        with open(f"{DATA_DIR}/possible_matchups.tsv", "r", encoding="utf-8") as f:
+        with open(f"{CORE_DIR}/possible_matchups.tsv", "r", encoding="utf-8") as f:
             for line in f:
                 if not line.strip() or line.startswith('['): continue
                 
@@ -222,7 +222,10 @@ def load_r32_combinations():
 # --- PART 1: SETUP & DATA LOADING ---
 # =============================================================================
 
-DATA_DIR = "."
+ACTIVE_SNAPSHOT = "wc2026"
+CORE_DIR = "data/core"
+SNAPSHOT_DIR = f"data/{ACTIVE_SNAPSHOT}"
+SIM_CUTOFF_DATE = "2026-06-11"  # Set to None to use latest live matches
 
 TEAM_STATS = {}
 TEAM_PROFILES = {}
@@ -326,7 +329,7 @@ ENGINE_SETTINGS = {
 def load_data():
     import unicodedata
     try:
-        def safe_read(file, sep=','):
+        def safe_read(file, sep=',', base_dir=CORE_DIR):
             # Only load columns required for simulation logic
             cols = None
             if file == "results.csv":
@@ -334,7 +337,7 @@ def load_data():
             elif file == "goalscorers.csv":
                 cols = ['date', 'team', 'penalty', 'minute']
             
-            data_path = file if file.startswith("/") else f"{DATA_DIR}/{file}"
+            data_path = file if file.startswith("/") else f"{base_dir}/{file}"
             try:
                 df = pd.read_csv(data_path, sep=sep, encoding='utf-8-sig', on_bad_lines='skip', usecols=cols)
             except:
@@ -349,14 +352,15 @@ def load_data():
                 df[col] = df[col].str.strip()
             return df
 
-        results_df = safe_read("results.csv")
-        goalscorers_df = safe_read("goalscorers.csv")
-        former_names_df = safe_read("former_names.csv")
-        formation_df = safe_read("Formations.csv")
-        player_df = safe_read("Player_Data.csv")
-        
-        # New Official Roster Data (Tab-Separated)
-        roster_df = safe_read("Official_Rosters.tsv", sep='\t')
+        # Append-only global history
+        results_df = safe_read("results.csv", base_dir=CORE_DIR)
+        goalscorers_df = safe_read("goalscorers.csv", base_dir=CORE_DIR)
+        former_names_df = safe_read("former_names.csv", base_dir=CORE_DIR)
+
+        # Frozen point-in-time tournament snapshot
+        formation_df = safe_read("Formations.csv", base_dir=SNAPSHOT_DIR)
+        player_df = safe_read("Player_Data.csv", base_dir=SNAPSHOT_DIR)
+        roster_df = safe_read("Official_Rosters.tsv", sep='\t', base_dir=SNAPSHOT_DIR)
         
         return results_df, goalscorers_df, former_names_df, player_df, formation_df, roster_df
     except Exception as e:
@@ -369,10 +373,45 @@ def calculate_squad_ratings(player_df, formation_df, roster_df):
     import numpy as np
     import difflib
     
-    # 1. Clean Player Data
+    # 1. Clean Player Data & Auto-Repair Swapped Age/Position/Club Columns
     player_df.columns = [str(c).strip().lower() for c in player_df.columns]
     if 'rat' not in player_df.columns and 'rating' in player_df.columns: player_df['rat'] = player_df['rating']
-    
+
+    pos_col = next((c for c in ['position(s)', 'pos', 'position'] if c in player_df.columns), 'position(s)')
+    if pos_col not in player_df.columns: player_df[pos_col] = ''
+    if 'club' not in player_df.columns: player_df['club'] = ''
+    if 'age' not in player_df.columns: player_df['age'] = 28
+
+    _pos_tokens = {
+        'GK', 'ST', 'CF', 'FW', 'LW', 'RW', 'AML', 'AMR', 'AMC', 'CAM', 'AM',
+        'DM', 'CDM', 'MC', 'CM', 'LM', 'RM', 'ML', 'MR', 'CB', 'DC', 'LB', 'RB',
+        'DL', 'DR', 'LWB', 'RWB', 'WBL', 'WBR', 'WB', 'DF', 'MF', 'DEF', 'MID', 'ATT'
+    }
+
+    def _looks_like_pos(val):
+        s = str(val).strip().upper()
+        if not s or s in {'NAN', '-', '—'}: return False
+        parts = [p.strip().replace('.', '') for p in s.split(',') if p.strip()]
+        return bool(parts) and all(p in _pos_tokens or p == 'ETC' for p in parts)
+
+    def _repair_player_row(row):
+        age_v = str(row.get('age', '')).strip()
+        pos_v = str(row.get(pos_col, '')).strip()
+        club_v = str(row.get('club', '')).strip()
+
+        # Fix Age <-> Position(s) swap (e.g., England: Alex Scott, Jacob Ramsey)
+        if not re.fullmatch(r'\d+(\.\d+)?', age_v) and re.fullmatch(r'\d+(\.\d+)?', pos_v):
+            age_v, pos_v = pos_v, age_v
+
+        # Fix Position(s) <-> Club swap (e.g., Japan onward)
+        if _looks_like_pos(club_v) and not _looks_like_pos(pos_v):
+            pos_v, club_v = club_v, pos_v
+
+        if club_v in {'-', '—', 'nan', 'NaN', 'Expired'}:
+            club_v = ''
+        return pd.Series([age_v, pos_v, club_v])
+
+    player_df[['age', pos_col, 'club']] = player_df.apply(_repair_player_row, axis=1)
     player_df['rat'] = pd.to_numeric(player_df['rat'].astype(str).str.extract(r'(\d+)')[0], errors='coerce')
     player_df['player_slug'] = player_df.get('name', '').apply(get_player_slug)
     player_df['team_slug'] = player_df.get('nation', '').apply(get_slug)
@@ -416,7 +455,8 @@ def calculate_squad_ratings(player_df, formation_df, roster_df):
             if not s1 or not s2: return False
             
             # Catch empty/free agents immediately so they don't falsely match each other
-            if s1 in ['free agent', 'expired', '-', '', 'none', 'unattached'] or s2 in ['free agent', 'expired', '-', '', 'none', 'unattached']:
+            empty_clubs = {'free agent', 'expired', '-', '—', '', 'none', 'unattached', 'nan'}
+            if s1 in empty_clubs or s2 in empty_clubs:
                 return False
                 
             # 2. Exact or direct substring
@@ -1145,7 +1185,9 @@ def _initialize_engine_impl():
         # Replaced the .str.lower().str.strip() with a full apply(get_slug)
         scorers_df['team'] = scorers_df['team'].replace(NAME_MAP).apply(get_slug)
         scorers_df['date'] = pd.to_datetime(scorers_df['date'], errors='coerce')
-        modern_scorers = scorers_df[scorers_df['date'] > RELEVANCE_CUTOFF]
+        modern_scorers = scorers_df[
+            (scorers_df['date'] > RELEVANCE_CUTOFF) & (scorers_df['date'] < cutoff_dt)
+        ]
         
         for _, row in modern_scorers.iterrows():
             t = row['team']
@@ -1363,6 +1405,26 @@ def engineer_team_signatures(results_df):
 
 TEAM_PRECOMPUTE = {}
 
+def get_talent_elo(raw_rating, stats_dict=None):
+    """
+    Maps a team's Squad OVR onto the same mean & spread as real Elo
+    (falls back to main.py's 25-Elo-per-point scale if stats are unavailable).
+    """
+    src = stats_dict if stats_dict is not None else TEAM_STATS
+    pairs = [
+        (src[t]['elo'], TEAM_TALENT[t]['talent_score'])
+        for t in TEAM_TALENT
+        if t in src and TEAM_TALENT[t].get('talent_score', 0) > 0
+    ]
+    if len(pairs) >= 10:
+        elos = np.array([p[0] for p in pairs], dtype=float)
+        tals = np.array([p[1] for p in pairs], dtype=float)
+        t_std = float(np.std(tals))
+        if t_std > 0.1:
+            return float(np.mean(elos) + ((raw_rating - float(np.mean(tals))) / t_std) * float(np.std(elos)))
+    return 1500.0 + ((raw_rating - 70.0) / 8.0) * 200.0
+
+
 def precompute_match_data():
     global TEAM_PRECOMPUTE
     TEAM_PRECOMPUTE = {}
@@ -1411,7 +1473,7 @@ def precompute_match_data():
         
         # Translate FIFA rating (0-99) into a "Talent Elo" equivalent
         raw_rating = talent.get('talent_score', 70.0)
-        talent_elo = 1000 + (raw_rating - 60) * 40
+        talent_elo = get_talent_elo(raw_rating)
         
         # 2. Apply the dynamic mathematical blend
         blended_elo = (base_elo * elo_weight_pct) + (talent_elo * talent_weight_pct)
@@ -2028,7 +2090,7 @@ def build_historical_snapshot(cutoff_date='2026-06-11', elo_weight_override=None
         if talent_weight_pct > 0.001:
             talent = TEAM_TALENT.get(t, {'talent_score': 64.0})
             raw_rating = talent.get('talent_score', 70.0)
-            talent_elo = 1000.0 + (raw_rating - 60.0) * 40.0
+            talent_elo = get_talent_elo(raw_rating, hist_stats)
             blended_elo = (elo_val * elo_weight_pct) + (talent_elo * talent_weight_pct)
         else:
             blended_elo = elo_val
