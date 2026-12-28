@@ -49069,7 +49069,7 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-01-18,Grenada,Jamaica,0,1,Friendly,St. George's,Grenada,FALSE
 2026-01-22,Panama,Mexico,0,1,Friendly,Panama City,Panama,FALSE
 2026-01-25,Bolivia,Mexico,0,1,Friendly,Santa Cruz,Bolivia,FALSE
-2026-01-26,Uzbekistan,China PR,2,2,Friendly,Dubai,United Arab Emirates,TRUE
+2026-01-26,Uzbekistan,China,2,2,Friendly,Dubai,United Arab Emirates,TRUE
 2026-02-25,Mexico,Iceland,4,0,Friendly,Querétaro,Mexico,FALSE
 2026-03-15,Bolivia,Trinidad and Tobago,3,0,Friendly,Santa Cruz,Bolivia,FALSE
 2026-03-25,Bermuda,DR Congo,0,2,Friendly,Zapopan,Mexico,TRUE
@@ -49077,6 +49077,7 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-03-25,Kazakhstan,Namibia,2,0,FIFA Series,Astana,Kazakhstan,FALSE
 2026-03-25,United States Virgin Islands,American Samoa,5,2,FIFA Series,Bayamón,Puerto Rico,TRUE
 2026-03-25,Puerto Rico,Guam,4,0,FIFA Series,Bayamón,Puerto Rico,FALSE
+2026-03-25,Eritrea,Eswatini,2,0,African Cup of Nations qualification,Meknes,Morocco,TRUE
 2026-03-26,Brazil,France,1,2,Friendly,Foxborough,United States,TRUE
 2026-03-26,Colombia,Croatia,1,2,Friendly,Orlando,United States,TRUE
 2026-03-26,Cyprus,Belarus,0,1,Friendly,Nicosia,Cyprus,FALSE
@@ -49101,7 +49102,9 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-03-26,Bonaire,Saint Vincent and the Grenadines,3,1,CONCACAF Series,Rincon,Bonaire,FALSE
 2026-03-26,Bahamas,Anguilla,1,3,CONCACAF Series,George Town,Cayman Islands,TRUE
 2026-03-26,Cayman Islands,British Virgin Islands,1,1,CONCACAF Series,George Town,Cayman Islands,FALSE
-2026-03-27,Algeria,Guatemala,7,0,Friendly,Genoa,Switzerland,TRUE
+2026-03-26,South Sudan,Djibouti,4,0,African Cup of Nations qualification,Juba,South Sudan,FALSE
+2026-03-26,Seychelles,Lesotho,0,0,African Cup of Nations qualification,Bloemfontein,South Africa,TRUE
+2026-03-27,Algeria,Guatemala,7,0,Friendly,Genoa,Italy,TRUE
 2026-03-27,Argentina,Mauritania,2,1,Friendly,Buenos Aires,Argentina,FALSE
 2026-03-27,Austria,Ghana,5,1,Friendly,Vienna,Austria,FALSE
 2026-03-27,England,Uruguay,1,1,Friendly,London,England,FALSE
@@ -49117,12 +49120,12 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-03-27,Spain,Serbia,3,0,Friendly,Villarreal,Spain,FALSE
 2026-03-27,Russia,Nicaragua,3,1,Friendly,Krasnodar,Russia,FALSE
 2026-03-27,Switzerland,Germany,3,4,Friendly,Basel,Switzerland,FALSE
-2026-03-27,Costa Rica,Jordan,2,2,Friendly,Antalya,Turkey,TRUE
-2026-03-27,Iran,Nigeria,1,2,Friendly,Antalya,Turkey,TRUE
-2026-03-27,China PR,Curaçao,2,0,FIFA Series,Sydney,Australia,TRUE
+2026-03-27,Costa Rica,Jordan,2,2,Jordan International Tournament,Antalya,Turkey,TRUE
+2026-03-27,Iran,Nigeria,1,2,Jordan International Tournament,Antalya,Turkey,TRUE
+2026-03-27,China,Curaçao,2,0,FIFA Series,Sydney,Australia,TRUE
 2026-03-27,Australia,Cameroon,1,0,FIFA Series,Sydney,Australia,FALSE
 2026-03-27,Azerbaijan,Saint Lucia,6,1,FIFA Series,Sumgait,Azerbaijan,FALSE
-2026-03-27,Solomon Islands,Bulgaria,2,1,FIFA Series,Jakarta,Indonesia,TRUE
+2026-03-27,Solomon Islands,Bulgaria,2,10,FIFA Series,Jakarta,Indonesia,TRUE
 2026-03-27,Indonesia,Saint Kitts and Nevis,4,0,FIFA Series,Jakarta,Indonesia,FALSE
 2026-03-27,Chile,Cape Verde,4,2,FIFA Series,Auckland,New Zealand,TRUE
 2026-03-27,New Zealand,Finland,0,2,FIFA Series,Auckland,New Zealand,FALSE
@@ -49132,6 +49135,9 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-03-27,Uzbekistan,Gabon,3,1,FIFA Series,Tashkent,Uzbekistan,FALSE
 2026-03-27,Guyana,Dominica,2,0,CONCACAF Series,Santiago de los Caballeros,Dominican Republic,TRUE
 2026-03-27,Belize,Sint Maarten,2,3,CONCACAF Series,Santiago de los Caballeros,Dominican Republic,TRUE
+2026-03-27,Chad,Burundi,0,4,African Cup of Nations qualification,N'Djamena,Chad,FALSE
+2026-03-27,São Tomé and Príncipe,Ethiopia,0,3,African Cup of Nations qualification,El Jadida,Morocco,TRUE
+2026-03-27,Somalia,Mauritius,0,0,African Cup of Nations qualification,Maputo,Mozambique,TRUE
 2026-03-28,Burkina Faso,Guinea-Bissau,5,0,Friendly,Ouagadougou,Burkina Faso,FALSE
 2026-03-28,Canada,Iceland,2,2,Friendly,Toronto,Canada,FALSE
 2026-03-28,Haiti,Tunisia,0,1,Friendly,Toronto,Canada,TRUE
@@ -49158,6 +49164,8 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-03-29,Bonaire,Saint Martin,0,3,CONCACAF Series,Rincon,Bonaire,FALSE
 2026-03-29,British Virgin Islands,Anguilla,4,0,CONCACAF Series,George Town,Cayman Islands,TRUE
 2026-03-29,Cayman Islands,Bahamas,1,0,CONCACAF Series,George Town,Cayman Islands,FALSE
+2026-03-29,South Sudan,Djibouti,0,1,African Cup of Nations qualification,Juba,South Sudan,FALSE
+2026-03-29,Lesotho,Seychelles,2,1,African Cup of Nations qualification,Bloemfontein,South Africa,TRUE
 2026-03-30,Cyprus,Moldova,3,2,Friendly,Nicosia,Cyprus,FALSE
 2026-03-30,Germany,Ghana,2,1,Friendly,Stuttgart,Germany,FALSE
 2026-03-30,Azerbaijan,Sierra Leone,1,1,FIFA Series,Sumgait,Azerbaijan,FALSE
@@ -49178,13 +49186,13 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-03-31,Brazil,Croatia,3,1,Friendly,Orlando,United States,TRUE
 2026-03-31,Burkina Faso,Guinea-Bissau,1,1,Friendly,Ouagadougou,Burkina Faso,FALSE
 2026-03-31,Canada,Tunisia,0,0,Friendly,Toronto,Canada,FALSE
-2026-03-31,Costa Rica,Iran,0,5,Friendly,Antalya,Turkey,TRUE
+2026-03-31,Costa Rica,Iran,0,5,Jordan International Tournament,Antalya,Turkey,TRUE
 2026-03-31,England,Japan,0,1,Friendly,London,England,FALSE
 2026-03-31,Equatorial Guinea,Madagascar,1,1,Friendly,Manavgat,Turkey,TRUE
 2026-03-31,Haiti,Iceland,1,1,Friendly,Toronto,Canada,TRUE
 2026-03-31,Hungary,Greece,0,0,Friendly,Budapest,Hungary,FALSE
 2026-03-31,Ivory Coast,Scotland,1,0,Friendly,Liverpool,England,TRUE
-2026-03-31,Jordan,Nigeria,2,2,Friendly,Antalya,Turkey,TRUE
+2026-03-31,Jordan,Nigeria,2,2,Jordan International Tournament,Antalya,Turkey,TRUE
 2026-03-31,Liberia,Libya,2,2,"Morocco, Capital of African Football",Casablanca,Morocco,TRUE
 2026-03-31,Botswana,Malawi,1,0,Mukuru 4 Nations,Francistown,Botswana,FALSE
 2026-03-31,Mexico,Belgium,1,1,Friendly,Chicago,United States,TRUE
@@ -49198,7 +49206,7 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-03-31,Republic of Ireland,North Macedonia,0,0,Friendly,Dublin,Republic of Ireland,FALSE
 2026-03-31,San Marino,Andorra,0,0,Friendly,Serravalle,San Marino,FALSE
 2026-03-31,Senegal,Gambia,3,1,Friendly,Diamniadio,Senegal,FALSE
-2026-03-31,Serbia,Saudi Arabia,2,1,Friendly,Backa Topola,Serbia,FALSE
+2026-03-31,Serbia,Saudi Arabia,2,1,Friendly,Bačka Topola,Serbia,FALSE
 2026-03-31,Slovakia,Romania,2,0,Friendly,Bratislava,Slovakia,FALSE
 2026-03-31,South Africa,Panama,1,2,Friendly,Cape Town,South Africa,FALSE
 2026-03-31,Spain,Egypt,0,0,Friendly,Barcelona,Spain,FALSE
@@ -49211,22 +49219,30 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-03-31,Sweden,Poland,3,2,FIFA World Cup qualification,Solna,Sweden,FALSE
 2026-03-31,Kosovo,Turkey,0,1,FIFA World Cup qualification,Pristina,Kosovo,FALSE
 2026-03-31,Czech Republic,Denmark,2,2,FIFA World Cup qualification,Prague,Czech Republic,FALSE
-2026-03-31,Cameroon,China PR,2,0,FIFA Series,Melbourne,Australia,TRUE
+2026-03-31,Cameroon,China,2,0,FIFA Series,Melbourne,Australia,TRUE
 2026-03-31,Australia,Curaçao,5,1,FIFA Series,Melbourne,Australia,FALSE
 2026-03-31,Kazakhstan,Comoros,1,0,FIFA Series,Astana,Kazakhstan,FALSE
-2026-06-02,Croatia,Belgium,0,2,Friendly,Rijeka,Croatia,FALSE
-2026-06-02,Georgia,Romania,1,1,Friendly,Tbilisi,Georgia,FALSE
-2026-06-02,Haiti,New Zealand,4,0,Friendly,Fort Lauderdale,United States,TRUE
-2026-06-02,Morocco,Madagascar,4,0,Friendly,Rabat,Morocco,FALSE
-2026-06-02,Wales,Ghana,1,1,Friendly,Cardiff,Wales,FALSE
-2026-06-01,Austria,Tunisia,1,0,Friendly,Vienna,Austria,FALSE
-2026-06-01,Bulgaria,Montenegro,0,1,Friendly,Plovdiv,Bulgaria,FALSE
-2026-06-01,Canada,Uzbekistan,2,0,Friendly,Edmonton,Canada,FALSE
-2026-06-01,Colombia,Costa Rica,3,1,Friendly,Bogota,Colombia,FALSE
-2026-06-01,Norway,Sweden,3,1,Friendly,Oslo,Norway,FALSE
-2026-06-01,Slovakia,Malta,2,1,Friendly,Dunajská Streda,Slovakia,FALSE
-2026-06-01,Turkey,North Macedonia,4,0,Friendly,Istanbul,Turkey,FALSE
-2026-06-01,Maldives,Afghanistan,0,1,Diamond Jubilee International Football Tournament,Malé,Maldives,FALSE
+2026-03-31,Eswatini,Eritrea,1,2,African Cup of Nations qualification,Lobamba,Eswatini,FALSE
+2026-03-31,Burundi,Chad,4,0,African Cup of Nations qualification,Bujumbura,Burundi,FALSE
+2026-03-31,Ethiopia,São Tomé and Príncipe,1,0,African Cup of Nations qualification,Dire Dawa,Ethiopia,FALSE
+2026-03-31,Mauritius,Somalia,0,0,African Cup of Nations qualification,Saint Pierre,Mauritius,FALSE
+2026-05-16,Republic of Ireland,Grenada,5,0,Friendly,Murcia,Spain,TRUE
+2026-05-22,Mexico,Ghana,2,0,Friendly,Puebla,Mexico,FALSE
+2026-05-26,Morocco,Burundi,5,0,Friendly,Salé,Morocco,FALSE
+2026-05-26,Nigeria,Zimbabwe,2,0,Unity Cup,London,England,TRUE
+2026-05-27,India,Jamaica,0,2,Unity Cup,London,England,TRUE
+2026-05-28,Republic of Ireland,Qatar,1,0,Friendly,Dublin,Republic of Ireland,FALSE
+2026-05-28,Egypt,Russia,1,0,Friendly,Cairo,Egypt,FALSE
+2026-05-29,Andorra,Iraq,0,1,Friendly,Girona,Spain,TRUE
+2026-05-29,Bosnia and Herzegovina,North Macedonia,0,0,Friendly,Sarajevo,Bosnia and Herzegovina,FALSE
+2026-05-29,Iran,Gambia,3,1,Friendly,Aksu,Turkey,TRUE
+2026-05-29,South Africa,Nicaragua,0,0,Friendly,Johannesburg,South Africa,FALSE
+2026-05-30,Ecuador,Saudi Arabia,2,1,Friendly,Harrison,United States,TRUE
+2026-05-30,South Korea,Trinidad and Tobago,5,0,Friendly,Provo,United States,TRUE
+2026-05-30,Mexico,Australia,1,0,Friendly,Pasadena,United States,TRUE
+2026-05-30,Scotland,Curaçao,4,1,Friendly,Glasgow,Scotland,FALSE
+2026-05-30,Zimbabwe,India,1,0,Unity Cup,London,England,TRUE
+2026-05-30,Nigeria,Jamaica,3,0,Unity Cup,London,England,TRUE
 2026-05-31,Brazil,Panama,6,2,Friendly,Rio de Janeiro,Brazil,FALSE
 2026-05-31,Cape Verde,Serbia,3,0,Friendly,Lisbon,Portugal,TRUE
 2026-05-31,Czech Republic,Kosovo,2,1,Friendly,Prague,Czech Republic,FALSE
@@ -49236,63 +49252,46 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-05-31,Switzerland,Jordan,4,1,Friendly,St. Gallen,Switzerland,FALSE
 2026-05-31,United States,Senegal,3,2,Friendly,Charlotte,United States,FALSE
 2026-05-31,Japan,Iceland,1,0,Friendly,Tokyo,Japan,FALSE
-2026-05-30,Ecuador,Saudi Arabia,2,1,Friendly,Harrison,United States,TRUE
-2026-05-30,South Korea,Trinidad and Tobago,5,0,Friendly,Provo,United States,TRUE
-2026-05-30,Mexico,Australia,1,0,Friendly,Pasadena,United States,TRUE
-2026-05-30,Scotland,Curaçao,4,1,Friendly,Glasgow,Scotland,FALSE
-2026-05-30,Zimbabwe,India,1,0,Unity Cup,London,England,TRUE
-2026-05-30,Nigeria,Jamaica,3,0,Unity Cup,London,England,TRUE
-2026-05-29,Andorra,Iraq,0,1,Friendly,Girona,Spain,TRUE
-2026-05-29,Bosnia and Herzegovina,North Macedonia,0,0,Friendly,Sarajevo,Bosnia and Herzegovina,FALSE
-2026-05-29,Iran,Gambia,3,1,Friendly,Aksu,Turkey,TRUE
-2026-05-29,South Africa,Nicaragua,0,0,Friendly,Johannesburg,South Africa,FALSE
-2026-05-28,Republic of Ireland,Qatar,1,0,Friendly,Dublin,Republic of Ireland,FALSE
-2026-05-28,Egypt,Russia,1,0,Friendly,Cairo,Egypt,FALSE
-2026-05-27,India,Jamaica,0,2,Unity Cup,London,England,TRUE
-2026-05-26,Morocco,Burundi,5,0,Friendly,Salé,Morocco,FALSE
-2026-05-26,Nigeria,Zimbabwe,2,0,Unity Cup,London,England,TRUE
-2026-05-22,Mexico,Ghana,2,0,Friendly,Puebla,Mexico,FALSE
-2026-05-16,Republic of Ireland,Grenada,5,0,Friendly,Murcia,Spain,TRUE
-2026-06-08,France,Northern Ireland,3,1,Friendly,Lille,France,FALSE
-2026-06-08,Netherlands,Uzbekistan,2,1,Friendly,New York,United States,TRUE
-2026-06-08,Peru,Spain,1,3,Friendly,Puebla,Mexico,TRUE
-2026-06-08,Mauritania,Niger,1,0,Friendly,Casablanca,Morocco,TRUE
-2026-06-07,Afghanistan,Pakistan,0,2,Diamond Jubilee International Football Tournament,Malé,Maldives,FALSE
-2026-06-07,Croatia,Slovenia,2,1,Friendly,Varaždin,Croatia,FALSE
-2026-06-07,Ecuador,Guatemala,3,0,Friendly,Columbus,United States,TRUE
-2026-06-07,Greece,Italy,0,1,Friendly,Heraklion,Greece,FALSE
-2026-06-07,Jordan,Colombia,0,2,Friendly,San Diego,United States,TRUE
-2026-06-07,Kosovo,Andorra,3,0,Friendly,Pristina,Kosovo,FALSE
-2026-06-07,Liechtenstein,Cyprus,0,2,Friendly,Vaduz,Liechtenstein,FALSE
-2026-06-07,Morocco,Norway,1,1,Friendly,Harrison,United States,TRUE
-2026-06-07,Denmark,Ukraine,2,1,Friendly,Odense,Denmark,FALSE
-2026-06-06,Vanuatu,Fiji,2,1,Friendly,Port Vila,Vanuatu,FALSE
-2026-06-06,Albania,Luxembourg,0,1,Friendly,Tirana,Albania,FALSE
-2026-06-06,Argentina,Honduras,2,0,Friendly,College Station,United States,TRUE
-2026-06-06,Armenia,Kazakhstan,1,1,Friendly,Yerevan,Armenia,FALSE
-2026-06-06,Australia,Switzerland,1,1,Friendly,San Diego,United States,TRUE
-2026-06-06,Belgium,Tunisia,5,0,Friendly,Brussels,Belgium,FALSE
-2026-06-06,Bermuda,Cape Verde,3,0,Friendly,East Hartford,United States,TRUE
-2026-06-06,Bolivia,Scotland,0,4,Friendly,Harrison,United States,TRUE
-2026-06-06,Brazil,Egypt,2,1,Friendly,Cleveland,United States,TRUE
-2026-06-06,Curaçao,Aruba,4,0,Friendly,Willemstad,Curaçao,FALSE
-2026-06-06,England,New Zealand,1,0,Friendly,Tampa,United States,TRUE
-2026-06-06,Sierra Leone,Liberia,1,0,Friendly,Bo,Sierra Leone,FALSE
-2026-06-06,Ethiopia,Malawi,1,0,Friendly,Dire Dawa,Ethiopia,FALSE
-2026-06-06,Gibraltar,Cayman Islands,4,1,Friendly,Gibraltar,Gibraltar,FALSE
-2026-06-06,Jamaica,South Africa,0,1,Friendly,Pachua,Mexico,TRUE
-2026-06-06,Kyrgyzstan,Palestine,0,0,Friendly,Bishkek,Kyrgyzstan,FALSE
-2026-06-06,Panama,Bosnia and Herzegovina,1,1,Friendly,St Louis,United States,TRUE
-2026-06-06,Portugal,Chile,2,1,Friendly,Oeiras,Portugal,FALSE
-2026-06-06,Qatar,El Salvador,0,0,Friendly,Los Angeles,United States,TRUE
-2026-06-06,Romania,Wales,2,1,Friendly,Bucharest,Romania,FALSE
-2026-06-06,United States,Germany,1,2,Friendly,Chicago,United States,FALSE
-2026-06-06,British Virgin Islands,Bonaire,2,0,Friendly,Malaga,Spain,TRUE
-2026-06-06,Gibraltar,Cayman Islands,4,1,Friendly,Europa Point,Gibraltar,FALSE
-2026-06-06,Venezuela,Turkey,1,2,Friendly,Fort Lauderdale,United States,TRUE
-2026-06-06,Myanmar,Guam,6,1,Tri-Nations Cup,Manila,Philippines,TRUE
-2026-06-06,Lithuania,Latvia,1,1,Baltic Cup,Kaunas,Lithuania,FALSE
-2026-06-06,Estonia,Faroe Islands,1,0,Baltic Cup,Pärnu,Estonia,FALSE
+2026-06-01,Austria,Tunisia,1,0,Friendly,Vienna,Austria,FALSE
+2026-06-01,Bulgaria,Montenegro,0,1,Friendly,Plovdiv,Bulgaria,FALSE
+2026-06-01,Canada,Uzbekistan,2,0,Friendly,Edmonton,Canada,FALSE
+2026-06-01,Colombia,Costa Rica,3,1,Friendly,Bogotá,Colombia,FALSE
+2026-06-01,Norway,Sweden,3,1,Friendly,Oslo,Norway,FALSE
+2026-06-01,Slovakia,Malta,2,1,Friendly,Dunajská Streda,Slovakia,FALSE
+2026-06-01,Turkey,North Macedonia,4,0,Friendly,Istanbul,Turkey,FALSE
+2026-06-01,Maldives,Afghanistan,0,1,Diamond Jubilee International Football Tournament,Malé,Maldives,FALSE
+2026-06-02,Croatia,Belgium,0,2,Friendly,Rijeka,Croatia,FALSE
+2026-06-02,Georgia,Romania,1,1,Friendly,Tbilisi,Georgia,FALSE
+2026-06-02,Haiti,New Zealand,4,0,Friendly,Fort Lauderdale,United States,TRUE
+2026-06-02,Morocco,Madagascar,4,0,Friendly,Rabat,Morocco,FALSE
+2026-06-02,Wales,Ghana,1,1,Friendly,Cardiff,Wales,FALSE
+2026-06-02,Padania,Raetia,4,1,CONIFA European Football Cup,Carate Brianza,Italy,FALSE
+2026-06-02,Rouet-Provence,Canton Ticino,0,1,CONIFA European Football Cup,Carate Brianza,Italy,TRUE
+2026-06-03,Padania,Greenland,3,1,CONIFA European Football Cup,Carate Brianza,Italy,FALSE
+2026-06-03,Canton Ticino,Northern Cyprus,1,5,CONIFA European Football Cup,Carate Brianza,Italy,TRUE
+2026-06-03,Albania,Israel,0,1,Friendly,Tirana,Albania,FALSE
+2026-06-03,DR Congo,Denmark,0,0,Friendly,Liège,Belgium,TRUE
+2026-06-03,Gibraltar,British Virgin Islands,4,0,Friendly,Europa Point,Gibraltar,FALSE
+2026-06-03,South Korea,El Salvador,1,0,Friendly,Provo,United States,TRUE
+2026-06-03,Luxembourg,Italy,0,1,Friendly,Luxembourg,Luxembourg,FALSE
+2026-06-03,Netherlands,Algeria,0,1,Friendly,Rotterdam,Netherlands,FALSE
+2026-06-03,Panama,Dominican Republic,4,2,Friendly,Panama City,Panama,FALSE
+2026-06-03,Poland,Nigeria,2,2,Friendly,Warsaw,Poland,FALSE
+2026-06-03,Philippines,Guam,5,1,Friendly,Manila,Philippines,FALSE
+2026-06-04,Raetia,Greenland,1,4,CONIFA European Football Cup,Carate Brianza,Italy,TRUE
+2026-06-04,Rouet-Provence,Northern Cyprus,0,4,CONIFA European Football Cup,Carate Brianza,Italy,TRUE
+2026-06-04,Maldives,Pakistan,0,3,Diamond Jubilee International Football Tournament,Malé,Maldives,FALSE
+2026-06-04,Andorra,Liechtenstein,2,0,Friendly,Encamp,Andorra,FALSE
+2026-06-04,Cambodia,Bhutan,4,0,Friendly,Phnom Penh,Cambodia,FALSE
+2026-06-04,France,Ivory Coast,1,2,Friendly,Nantes,France,FALSE
+2026-06-04,Guatemala,Czech Republic,1,3,Friendly,Harrison,United States,TRUE
+2026-06-04,Iran,Mali,2,0,Friendly,Antalya,Turkey,TRUE
+2026-06-04,Lesotho,Kenya,1,1,Friendly,Pretoria,South Africa,TRUE
+2026-06-04,Mexico,Serbia,5,1,Friendly,Toluca,Mexico,FALSE
+2026-06-04,Northern Ireland,Guinea,1,0,Friendly,La Línea de la Concepción,Spain,TRUE
+2026-06-04,Slovenia,Cyprus,1,1,Friendly,Ljubljana,Slovenia,FALSE
+2026-06-04,Spain,Iraq,1,1,Friendly,A Coruña,Spain,FALSE
+2026-06-04,Sweden,Greece,2,2,Friendly,Solna,Sweden,FALSE
 2026-06-05,Angola,Mauritania,1,1,Friendly,Casablanca,Morocco,TRUE
 2026-06-05,Azerbaijan,Malta,0,2,Friendly,Szombathely,Hungary,TRUE
 2026-06-05,Belarus,Syria,4,1,Friendly,Minsk,Belarus,FALSE
@@ -49307,29 +49306,724 @@ date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 2026-06-05,San Marino,Bangladesh,1,2,Friendly,Serravalle,San Marino,FALSE
 2026-06-05,Singapore,China,1,2,Friendly,Singapore,Singapore,FALSE
 2026-06-05,Slovakia,Montenegro,2,2,Friendly,Košice,Slovakia,FALSE
-2026-06-05,Tajikistan,India,3,1,Friendly,Tursunzade,Tajikistan,FALSE
+2026-06-05,Tajikistan,India,3,1,Friendly,Tursunzoda,Tajikistan,FALSE
 2026-06-05,Thailand,Kuwait,2,2,Friendly,Pathum Thani,Thailand,FALSE
 2026-06-05,Russia,Burkina Faso,3,0,Friendly,Volgograd,Russia,FALSE
 2026-06-05,Benin,Niger,1,1,Friendly,Casablanca,Morocco,TRUE
 2026-06-05,Central African Republic,Togo,1,1,Friendly,Mohammedia,Morocco,TRUE
 2026-06-05,Puerto Rico,Saudi Arabia,0,3,Friendly,Austin,United States,TRUE
-2026-06-04,Andorra,Liechtenstein,2,0,Friendly,Encamp,Andorra,FALSE
-2026-06-04,Cambodia,Bhutan,4,0,Friendly,Phnom Penh,Cambodia,FALSE
-2026-06-04,France,Ivory Coast,1,2,Friendly,Nantes,France,FALSE
-2026-06-04,Guatemala,Czech Republic,1,5,Friendly,Harrison,United States,TRUE
-2026-06-04,Iran,Mali,2,0,Friendly,Antalya,Turkey,TRUE
-2026-06-04,Lesotho,Kenya,1,1,Friendly,Pretoria,South Africa,TRUE
-2026-06-04,Mexico,Serbia,5,1,Friendly,Toluca,Mexico,FALSE
-2026-06-04,Northern Ireland,Guinea,1,0,Friendly,La Línea de la Concepción,Spain,TRUE
-2026-06-04,Slovenia,Cyprus,1,1,Friendly,Ljubljana,Slovenia,FALSE
-2026-06-04,Spain,Iraq,1,1,Friendly,La Coruna,Spain,FALSE
-2026-06-04,Sweden,Greece,2,2,Friendly,Solna,Sweden,FALSE
-2026-06-03,Albania,Israel,0,1,Friendly,Tirana,Albania,FALSE
-2026-06-03,DR Congo,Denmark,0,0,Friendly,Liège,Belgium,TRUE
-2026-06-03,Gibraltar,British Virgin Islands,4,0,Friendly,Europa Point,Gibraltar,FALSE
-2026-06-03,South Korea,El Salvador,1,0,Friendly,Provo,United States,TRUE
-2026-06-03,Luxembourg,Italy,0,1,Friendly,Luxembourg,Luxembourg,FALSE
-2026-06-03,Netherlands,Algeria,0,1,Friendly,Rotterdam,Netherlands,FALSE
-2026-06-03,Panama,Dominican Republic,4,2,Friendly,Panama City,Panama,FALSE
-2026-06-03,Poland,Nigeria,2,2,Friendly,Warsaw,Poland,FALSE
-2026-06-03,Philippines,Guam,5,1,Friendly,Manila,Philippines,FALSE
+2026-06-06,Raetia,Rouet-Provence,3,3,CONIFA European Football Cup,Carate Brianza,Italy,TRUE
+2026-06-06,Greenland,Canton Ticino,3,2,CONIFA European Football Cup,Carate Brianza,Italy,TRUE
+2026-06-06,Padania,Northern Cyprus,1,6,CONIFA European Football Cup,Carate Brianza,Italy,FALSE
+2026-06-06,Vanuatu,Fiji,2,1,Friendly,Port Vila,Vanuatu,FALSE
+2026-06-06,Albania,Luxembourg,0,1,Friendly,Tirana,Albania,FALSE
+2026-06-06,Argentina,Honduras,2,0,Friendly,College Station,United States,TRUE
+2026-06-06,Armenia,Kazakhstan,1,1,Friendly,Yerevan,Armenia,FALSE
+2026-06-06,Australia,Switzerland,1,1,Friendly,San Diego,United States,TRUE
+2026-06-06,Belgium,Tunisia,5,0,Friendly,Brussels,Belgium,FALSE
+2026-06-06,Bermuda,Cape Verde,0,3,Friendly,East Hartford,United States,TRUE
+2026-06-06,Bolivia,Scotland,0,4,Friendly,Harrison,United States,TRUE
+2026-06-06,Brazil,Egypt,2,1,Friendly,Cleveland,United States,TRUE
+2026-06-06,Curaçao,Aruba,4,0,Friendly,Willemstad,Curaçao,FALSE
+2026-06-06,England,New Zealand,1,0,Friendly,Tampa,United States,TRUE
+2026-06-06,Sierra Leone,Liberia,1,0,Friendly,Bo,Sierra Leone,FALSE
+2026-06-06,Ethiopia,Malawi,1,0,Friendly,Dire Dawa,Ethiopia,FALSE
+2026-06-06,Jamaica,South Africa,1,1,Friendly,Pachuca,Mexico,TRUE
+2026-06-06,Kyrgyzstan,Palestine,0,0,Friendly,Bishkek,Kyrgyzstan,FALSE
+2026-06-06,Panama,Bosnia and Herzegovina,1,1,Friendly,St. Louis,United States,TRUE
+2026-06-06,Portugal,Chile,2,1,Friendly,Oeiras,Portugal,FALSE
+2026-06-06,Qatar,El Salvador,0,0,Friendly,Los Angeles,United States,TRUE
+2026-06-06,Romania,Wales,2,1,Friendly,Bucharest,Romania,FALSE
+2026-06-06,United States,Germany,1,2,Friendly,Chicago,United States,FALSE
+2026-06-06,British Virgin Islands,Bonaire,2,0,Friendly,Málaga,Spain,TRUE
+2026-06-06,Gibraltar,Cayman Islands,4,1,Friendly,Europa Point,Gibraltar,FALSE
+2026-06-06,Venezuela,Turkey,1,2,Friendly,Fort Lauderdale,United States,TRUE
+2026-06-06,Myanmar,Guam,6,1,Tri-Nations Cup,Manila,Philippines,TRUE
+2026-06-06,Lithuania,Latvia,1,1,Baltic Cup,Kaunas,Lithuania,FALSE
+2026-06-06,Estonia,Faroe Islands,1,0,Baltic Cup,Pärnu,Estonia,FALSE
+2026-06-07,Afghanistan,Pakistan,0,2,Diamond Jubilee International Football Tournament,Malé,Maldives,TRUE
+2026-06-07,Croatia,Slovenia,2,1,Friendly,Varaždin,Croatia,FALSE
+2026-06-07,Ecuador,Guatemala,3,0,Friendly,Columbus,United States,TRUE
+2026-06-07,Greece,Italy,0,1,Friendly,Heraklion,Greece,FALSE
+2026-06-07,Jordan,Colombia,0,2,Friendly,San Diego,United States,TRUE
+2026-06-07,Kosovo,Andorra,3,0,Friendly,Pristina,Kosovo,FALSE
+2026-06-07,Liechtenstein,Cyprus,0,2,Friendly,Vaduz,Liechtenstein,FALSE
+2026-06-07,Morocco,Norway,1,1,Friendly,Harrison,United States,TRUE
+2026-06-07,Denmark,Ukraine,2,1,Friendly,Odense,Denmark,FALSE
+2026-06-08,France,Northern Ireland,3,1,Friendly,Lille,France,FALSE
+2026-06-08,Netherlands,Uzbekistan,2,1,Friendly,New York,United States,TRUE
+2026-06-08,Peru,Spain,1,3,Friendly,Puebla,Mexico,TRUE
+2026-06-08,Mauritania,Niger,1,0,Friendly,Casablanca,Morocco,TRUE
+2026-06-09,Angola,Central African Republic,3,0,Friendly,Casablanca,Morocco,TRUE
+2026-06-09,Argentina,Iceland,3,0,Friendly,Auburn,United States,TRUE
+2026-06-09,Armenia,Moldova,1,1,Friendly,Yerevan,Armenia,FALSE
+2026-06-09,Azerbaijan,San Marino,2,1,Friendly,Szombathely,Hungary,TRUE
+2026-06-09,Belarus,Burkina Faso,2,2,Friendly,Minsk,Belarus,FALSE
+2026-06-09,Cambodia,Hong Kong,2,0,Friendly,Phnom Penh,Cambodia,FALSE
+2026-06-09,China,Thailand,0,0,Friendly,Hangzhou,China,FALSE
+2026-06-09,DR Congo,Chile,1,2,Friendly,Orléans,France,TRUE
+2026-06-09,Equatorial Guinea,Comoros,0,1,Friendly,Marrakesh,Morocco,TRUE
+2026-06-09,Ethiopia,Malawi,1,1,Friendly,Dire Dawa,Ethiopia,FALSE
+2026-06-09,Hungary,Kazakhstan,3,1,Friendly,Debrecen,Hungary,FALSE
+2026-06-09,Indonesia,Mozambique,1,0,Friendly,Jakarta,Indonesia,FALSE
+2026-06-09,Kyrgyzstan,Palestine,0,0,Friendly,Bishkek,Kyrgyzstan,FALSE
+2026-06-09,Saudi Arabia,Senegal,0,0,Friendly,San Antonio,United States,TRUE
+2026-06-09,Tajikistan,India,1,1,Friendly,Hisor,Tajikistan,FALSE
+2026-06-09,Philippines,Myanmar,5,1,Tri-Nations Cup,Manila,Philippines,FALSE
+2026-06-09,Latvia,Faroe Islands,0,1,Baltic Cup,Riga,Latvia,FALSE
+2026-06-09,Estonia,Lithuania,1,0,Baltic Cup,Tallinn,Estonia,FALSE
+2026-06-09,Russia,Trinidad and Tobago,3,0,Friendly,Kaliningrad,Russia,FALSE
+2026-06-09,Togo,Benin,5,1,Friendly,Lomé,Togo,FALSE
+2026-06-09,Liberia,Sierra Leone,3,1,Friendly,Monrovia,Liberia,FALSE
+2026-06-09,Iraq,Venezuela,0,2,Friendly,Bridgeview,United States,TRUE
+2026-06-10,Bolivia,Algeria,0,4,Friendly,Kansas City,United States,TRUE
+2026-06-10,England,Costa Rica,3,0,Friendly,Orlando,United States,TRUE
+2026-06-10,Portugal,Nigeria,2,1,Friendly,Leiria,Portugal,FALSE
+2026-06-10,Afghanistan,Pakistan,0,2,Diamond Jubilee International Football Tournament,Malé,Maldives,TRUE
+2026-06-11,Mexico,South Africa,2,0,FIFA World Cup,Mexico City,Mexico,FALSE
+2026-06-11,South Korea,Czech Republic,2,1,FIFA World Cup,Zapopan,Mexico,TRUE
+2026-06-12,Canada,Bosnia and Herzegovina,1,1,FIFA World Cup,Toronto,Canada,FALSE
+2026-06-12,United States,Paraguay,4,1,FIFA World Cup,Inglewood,United States,FALSE
+2026-06-13,Qatar,Switzerland,1,1,FIFA World Cup,Santa Clara,United States,TRUE
+2026-06-13,Brazil,Morocco,1,1,FIFA World Cup,East Rutherford,United States,TRUE
+2026-06-13,Haiti,Scotland,0,1,FIFA World Cup,Foxborough,United States,TRUE
+2026-06-13,Australia,Turkey,2,0,FIFA World Cup,Vancouver,Canada,TRUE
+2026-06-14,Germany,Curaçao,7,1,FIFA World Cup,Houston,United States,TRUE
+2026-06-14,Ivory Coast,Ecuador,1,0,FIFA World Cup,Philadelphia,United States,TRUE
+2026-06-14,Netherlands,Japan,2,2,FIFA World Cup,Arlington,United States,TRUE
+2026-06-14,Sweden,Tunisia,5,1,FIFA World Cup,Guadalupe,Mexico,TRUE
+2026-06-15,Belgium,Egypt,1,1,FIFA World Cup,Seattle,United States,TRUE
+2026-06-15,Iran,New Zealand,2,2,FIFA World Cup,Inglewood,United States,TRUE
+2026-06-15,Spain,Cape Verde,0,0,FIFA World Cup,Atlanta,United States,TRUE
+2026-06-15,Saudi Arabia,Uruguay,1,1,FIFA World Cup,Miami Gardens,United States,TRUE
+2026-06-16,France,Senegal,3,1,FIFA World Cup,East Rutherford,United States,TRUE
+2026-06-16,Iraq,Norway,1,4,FIFA World Cup,Foxborough,United States,TRUE
+2026-06-16,Argentina,Algeria,3,0,FIFA World Cup,Kansas City,United States,TRUE
+2026-06-16,Austria,Jordan,3,1,FIFA World Cup,Santa Clara,United States,TRUE
+2026-06-17,Portugal,DR Congo,1,1,FIFA World Cup,Houston,United States,TRUE
+2026-06-17,Uzbekistan,Colombia,1,3,FIFA World Cup,Mexico City,Mexico,TRUE
+2026-06-17,England,Croatia,4,2,FIFA World Cup,Arlington,United States,TRUE
+2026-06-17,Ghana,Panama,1,0,FIFA World Cup,Toronto,Canada,TRUE
+2026-06-18,Czech Republic,South Africa,1,1,FIFA World Cup,Atlanta,United States,TRUE
+2026-06-18,Mexico,South Korea,1,0,FIFA World Cup,Zapopan,Mexico,FALSE
+2026-06-18,Switzerland,Bosnia and Herzegovina,4,1,FIFA World Cup,Inglewood,United States,TRUE
+2026-06-18,Canada,Qatar,6,0,FIFA World Cup,Vancouver,Canada,FALSE
+2026-06-19,Scotland,Morocco,0,1,FIFA World Cup,Foxborough,United States,TRUE
+2026-06-19,Brazil,Haiti,3,0,FIFA World Cup,Philadelphia,United States,TRUE
+2026-06-19,United States,Australia,2,0,FIFA World Cup,Seattle,United States,FALSE
+2026-06-19,Turkey,Paraguay,0,1,FIFA World Cup,Santa Clara,United States,TRUE
+2026-06-20,Germany,Ivory Coast,2,1,FIFA World Cup,Toronto,Canada,TRUE
+2026-06-20,Ecuador,Curaçao,0,0,FIFA World Cup,Kansas City,United States,TRUE
+2026-06-20,Netherlands,Sweden,5,1,FIFA World Cup,Houston,United States,TRUE
+2026-06-20,Tunisia,Japan,0,4,FIFA World Cup,Guadalupe,Mexico,TRUE
+2026-06-21,Belgium,Iran,0,0,FIFA World Cup,Inglewood,United States,TRUE
+2026-06-21,New Zealand,Egypt,1,3,FIFA World Cup,Vancouver,Canada,TRUE
+2026-06-21,Spain,Saudi Arabia,4,0,FIFA World Cup,Atlanta,United States,TRUE
+2026-06-21,Uruguay,Cape Verde,2,2,FIFA World Cup,Miami Gardens,United States,TRUE
+2026-06-22,France,Iraq,3,0,FIFA World Cup,Philadelphia,United States,TRUE
+2026-06-22,Norway,Senegal,3,2,FIFA World Cup,East Rutherford,United States,TRUE
+2026-06-22,Argentina,Austria,2,0,FIFA World Cup,Arlington,United States,TRUE
+2026-06-22,Jordan,Algeria,1,2,FIFA World Cup,Santa Clara,United States,TRUE
+2026-06-23,Portugal,Uzbekistan,5,0,FIFA World Cup,Houston,United States,TRUE
+2026-06-23,Colombia,DR Congo,1,0,FIFA World Cup,Zapopan,Mexico,TRUE
+2026-06-23,England,Ghana,0,0,FIFA World Cup,Foxborough,United States,TRUE
+2026-06-23,Panama,Croatia,0,1,FIFA World Cup,Toronto,Canada,TRUE
+2026-06-24,Mexico,Czech Republic,3,0,FIFA World Cup,Mexico City,Mexico,FALSE
+2026-06-24,South Africa,South Korea,1,0,FIFA World Cup,Guadalupe,Mexico,TRUE
+2026-06-24,Canada,Switzerland,1,2,FIFA World Cup,Vancouver,Canada,FALSE
+2026-06-24,Bosnia and Herzegovina,Qatar,3,1,FIFA World Cup,Seattle,United States,TRUE
+2026-06-24,Scotland,Brazil,0,3,FIFA World Cup,Miami Gardens,United States,TRUE
+2026-06-24,Morocco,Haiti,4,2,FIFA World Cup,Atlanta,United States,TRUE
+2026-06-25,United States,Turkey,2,3,FIFA World Cup,Inglewood,United States,FALSE
+2026-06-25,Paraguay,Australia,0,0,FIFA World Cup,Santa Clara,United States,TRUE
+2026-06-25,Curaçao,Ivory Coast,0,2,FIFA World Cup,Philadelphia,United States,TRUE
+2026-06-25,Ecuador,Germany,2,1,FIFA World Cup,East Rutherford,United States,TRUE
+2026-06-25,Japan,Sweden,1,1,FIFA World Cup,Arlington,United States,TRUE
+2026-06-25,Tunisia,Netherlands,1,3,FIFA World Cup,Kansas City,United States,TRUE
+2026-06-26,Egypt,Iran,1,1,FIFA World Cup,Seattle,United States,TRUE
+2026-06-26,New Zealand,Belgium,1,5,FIFA World Cup,Vancouver,Canada,TRUE
+2026-06-26,Cape Verde,Saudi Arabia,0,0,FIFA World Cup,Houston,United States,TRUE
+2026-06-26,Uruguay,Spain,0,1,FIFA World Cup,Zapopan,Mexico,TRUE
+2026-06-26,Norway,France,1,4,FIFA World Cup,Foxborough,United States,TRUE
+2026-06-26,Senegal,Iraq,5,0,FIFA World Cup,Toronto,Canada,TRUE
+2026-06-27,Algeria,Austria,3,3,FIFA World Cup,Kansas City,United States,TRUE
+2026-06-27,Jordan,Argentina,1,3,FIFA World Cup,Arlington,United States,TRUE
+2026-06-27,Colombia,Portugal,0,0,FIFA World Cup,Miami Gardens,United States,TRUE
+2026-06-27,DR Congo,Uzbekistan,3,1,FIFA World Cup,Atlanta,United States,TRUE
+2026-06-27,Panama,England,0,2,FIFA World Cup,East Rutherford,United States,TRUE
+2026-06-27,Croatia,Ghana,2,1,FIFA World Cup,Philadelphia,United States,TRUE
+2026-06-28,South Africa,Canada,0,1,FIFA World Cup,Inglewood,United States,TRUE
+2026-06-29,Brazil,Japan,2,1,FIFA World Cup,Houston,United States,TRUE
+2026-06-29,Germany,Paraguay,1,1,FIFA World Cup,Foxborough,United States,TRUE
+2026-06-29,Netherlands,Morocco,1,1,FIFA World Cup,Guadalupe,Mexico,TRUE
+2026-06-30,Ivory Coast,Norway,1,2,FIFA World Cup,Arlington,United States,TRUE
+2026-06-30,France,Sweden,3,0,FIFA World Cup,East Rutherford,United States,TRUE
+2026-06-30,Mexico,Ecuador,2,0,FIFA World Cup,Mexico City,Mexico,FALSE
+2026-07-01,England,DR Congo,2,1,FIFA World Cup,Atlanta,United States,TRUE
+2026-07-01,Belgium,Senegal,3,2,FIFA World Cup,Seattle,United States,TRUE
+2026-07-01,United States,Bosnia and Herzegovina,2,0,FIFA World Cup,Santa Clara,United States,FALSE
+2026-07-02,Spain,Austria,3,0,FIFA World Cup,Inglewood,United States,TRUE
+2026-07-02,Portugal,Croatia,2,1,FIFA World Cup,Toronto,Canada,TRUE
+2026-07-02,Switzerland,Algeria,2,0,FIFA World Cup,Vancouver,Canada,TRUE
+2026-07-03,Australia,Egypt,1,1,FIFA World Cup,Arlington,United States,TRUE
+2026-07-03,Argentina,Cape Verde,3,2,FIFA World Cup,Miami Gardens,United States,TRUE
+2026-07-03,Colombia,Ghana,1,0,FIFA World Cup,Kansas City,United States,TRUE
+2026-07-04,Canada,Morocco,0,3,FIFA World Cup,Houston,United States,TRUE
+2026-07-04,Paraguay,France,0,1,FIFA World Cup,Philadelphia,United States,TRUE
+2026-07-05,Brazil,Norway,1,2,FIFA World Cup,East Rutherford,United States,TRUE
+2026-07-05,Mexico,England,2,3,FIFA World Cup,Mexico City,Mexico,FALSE
+2026-07-06,Portugal,Spain,0,1,FIFA World Cup,Dallas,United States,TRUE
+2026-07-06,United States,Belgium,1,4,FIFA World Cup,Seattle,United States,FALSE
+2026-07-07,Argentina,Egypt,3,2,FIFA World Cup,Atlanta,United States,TRUE
+2026-07-07,Switzerland,Colombia,0,0,FIFA World Cup,Vancouver,Canada,TRUE
+2026-07-09,France,Morocco,2,0,FIFA World Cup,Foxborough,United States,TRUE
+2026-07-10,Spain,Belgium,2,1,FIFA World Cup,Inglewood,United States,TRUE
+2026-07-11,Norway,England,1,2,FIFA World Cup,Miami Gardens,United States,TRUE
+2026-07-11,Argentina,Switzerland,3,1,FIFA World Cup,Kansas City,United States,TRUE
+2026-07-14,France,Spain,0,2,FIFA World Cup,Arlington,United States,TRUE
+2026-07-15,England,Argentina,1,2,FIFA World Cup,Atlanta,United States,TRUE
+2026-07-18,France,England,4,6,FIFA World Cup,Miami Gardens,United States,TRUE
+2026-07-18,Vietnam,Myanmar,4,0,Friendly,Thai Nguyen,Vietnam,FALSE
+2026-07-19,Spain,Argentina,1,0,FIFA World Cup,East Rutherford,United States,TRUE
+2026-07-24,Cambodia,Singapore,1,2,ASEAN Championship,Phnom Penh,Cambodia,FALSE
+2026-07-24,Timor-Leste,Vietnam,0,7,ASEAN Championship,Chonburi,Thailand,TRUE
+2026-07-25,Myanmar,Malaysia,1,2,ASEAN Championship,Yangon,Myanmar,FALSE
+2026-07-25,Laos,Thailand,0,5,ASEAN Championship,Vientiane,Laos,FALSE
+2026-07-27,Singapore,Timor-Leste,2,0,ASEAN Championship,Kallang,Singapore,FALSE
+2026-07-27,Indonesia,Cambodia,5,1,ASEAN Championship,Bogor,Indonesia,FALSE
+2026-07-28,Philippines,Myanmar,1,4,ASEAN Championship,Capas,Philippines,FALSE
+2026-07-28,Malaysia,Laos,4,0,ASEAN Championship,Kuala Lumpur,Malaysia,FALSE
+2026-07-31,Timor-Leste,Indonesia,0,3,ASEAN Championship,Chonburi,Thailand,TRUE
+2026-07-31,Vietnam,Singapore,0,0,ASEAN Championship,Hanoi,Vietnam,FALSE
+2026-08-01,Laos,Philippines,1,4,ASEAN Championship,Vientiane,Laos,FALSE
+2026-08-01,Thailand,Malaysia,2,0,ASEAN Championship,Bangkok,Thailand,FALSE
+2026-08-03,Cambodia,Timor-Leste,3,0,ASEAN Championship,Phnom Penh,Cambodia,FALSE
+2026-08-03,Indonesia,Vietnam,0,3,ASEAN Championship,Bogor,Indonesia,FALSE
+2026-08-04,Myanmar,Laos,7,2,ASEAN Championship,Yangon,Myanmar,FALSE
+2026-08-04,Philippines,Thailand,0,1,ASEAN Championship,Capas,Philippines,FALSE
+2026-08-07,Vietnam,Cambodia,3,1,ASEAN Championship,Hanoi,Vietnam,FALSE
+2026-08-07,Singapore,Indonesia,1,1,ASEAN Championship,Kallang,Singapore,FALSE
+2026-08-08,Thailand,Myanmar,2,0,ASEAN Championship,Bangkok,Thailand,FALSE
+2026-08-08,Malaysia,Philippines,1,0,ASEAN Championship,Kuala Lumpur,Malaysia,FALSE
+2026-08-15,Singapore,Thailand,1,3,ASEAN Championship,Kallang,Singapore,FALSE
+2026-08-16,Malaysia,Vietnam,0,2,ASEAN Championship,Kuala Lumpur,Malaysia,FALSE
+2026-08-18,Thailand,Singapore,1,2,ASEAN Championship,Bangkok,Thailand,FALSE
+2026-08-19,Vietnam,Malaysia,2,0,ASEAN Championship,Hanoi,Vietnam,FALSE
+2026-08-22,Thailand,Vietnam,0,2,ASEAN Championship,Bangkok,Thailand,FALSE
+2026-08-26,Vietnam,Thailand,2,2,ASEAN Championship,Hanoi,Vietnam,FALSE
+2026-09-18,Papua New Guinea,Vanuatu,2,1,MSG Prime Minister's Cup,Suva,Fiji,TRUE
+2026-09-18,Fiji,Solomon Islands,3,3,MSG Prime Minister's Cup,Suva,Fiji,FALSE
+2026-09-21,Dominica,Anguilla,1,0,Friendly,Roseau,Dominica,FALSE
+2026-09-21,New Caledonia,Solomon Islands,0,2,MSG Prime Minister's Cup,Suva,Fiji,TRUE
+2026-09-21,Fiji,Vanuatu,0,1,MSG Prime Minister's Cup,Suva,Fiji,FALSE
+2026-09-23,Azerbaijan,Tajikistan,1,0,Friendly,Baku,Azerbaijan,FALSE
+2026-09-23,Gibraltar,São Tomé and Príncipe,0,0,Friendly,Gibraltar,Gibraltar,FALSE
+2026-09-23,Turks and Caicos Islands,Montserrat,0,2,CONCACAF Nations League,Providenciales,Turks and Caicos Islands,FALSE
+2026-09-23,Antigua and Barbuda,Aruba,0,1,CONCACAF Nations League,North Sound,Antigua and Barbuda,FALSE
+2026-09-23,Bahamas,Saint Martin,0,8,CONCACAF Nations League,Upper Bethlehem,United States Virgin Islands,TRUE
+2026-09-23,Iraq,Oman,1,1,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-09-23,Saudi Arabia,Kuwait,1,0,Gulf Cup,Jeddah,Saudi Arabia,FALSE
+2026-09-24,China,Maldives,3,0,Friendly,Chongqing,China,FALSE
+2026-09-24,South Korea,Ecuador,3,0,Friendly,Suwon,South Korea,FALSE
+2026-09-24,Palestine,New Zealand,2,2,Friendly,Chongqing,China,TRUE
+2026-09-24,Uzbekistan,Iran,3,1,Friendly,Ferghana,Uzbekistan,FALSE
+2026-09-24,Netherlands,Germany,1,1,UEFA Nations League,Amsterdam,Netherlands,FALSE
+2026-09-24,Serbia,Greece,1,2,UEFA Nations League,Belgrade,Serbia,FALSE
+2026-09-24,Portugal,Wales,1,0,UEFA Nations League,Lisbon,Portugal,FALSE
+2026-09-24,Norway,Denmark,3,2,UEFA Nations League,Oslo,Norway,FALSE
+2026-09-24,Austria,Israel,3,1,UEFA Nations League,Linz,Austria,FALSE
+2026-09-24,Kosovo,Republic of Ireland,1,0,UEFA Nations League,Pristina,Kosovo,FALSE
+2026-09-24,Andorra,Malta,1,2,UEFA Nations League,Encamp,Andorra,FALSE
+2026-09-24,Liechtenstein,Lithuania,0,2,UEFA Nations League,Vaduz,Liechtenstein,FALSE
+2026-09-24,Ivory Coast,Ghana,2,0,African Cup of Nations qualification,Bouaké,Ivory Coast,FALSE
+2026-09-24,DR Congo,Equatorial Guinea,2,0,African Cup of Nations qualification,Kinshasa,DR Congo,FALSE
+2026-09-24,Sierra Leone,Zimbabwe,2,3,African Cup of Nations qualification,El Jadida,Morocco,TRUE
+2026-09-24,Mauritania,Central African Republic,3,1,African Cup of Nations qualification,Casablanca,Morocco,TRUE
+2026-09-24,Namibia,Congo,1,0,African Cup of Nations qualification,Gaborone,Botswana,TRUE
+2026-09-24,Cameroon,Comoros,3,1,African Cup of Nations qualification,Garoua,Cameroon,FALSE
+2026-09-24,Libya,Botswana,2,2,African Cup of Nations qualification,Tripoli,Libya,FALSE
+2026-09-24,Tunisia,Uganda,1,1,African Cup of Nations qualification,Radès,Tunisia,FALSE
+2026-09-24,Costa Rica,Curaçao,3,4,CONCACAF Nations League,San José,Costa Rica,FALSE
+2026-09-24,Dominican Republic,Nicaragua,3,2,CONCACAF Nations League,Santiago de los Caballeros,Dominican Republic,FALSE
+2026-09-24,Haiti,Trinidad and Tobago,3,2,CONCACAF Nations League,Kingston,Jamaica,TRUE
+2026-09-24,Puerto Rico,Guyana,0,1,CONCACAF Nations League,Roseau,Dominica,TRUE
+2026-09-24,Dominica,Cayman Islands,0,0,CONCACAF Nations League,Roseau,Dominica,FALSE
+2026-09-24,Laos,Brunei,3,1,FIFA ASEAN Challenge Cup,Kowloon,Hong Kong,TRUE
+2026-09-24,Myanmar,Timor-Leste,2,0,FIFA ASEAN Challenge Cup,Kowloon,Hong Kong,TRUE
+2026-09-24,United Arab Emirates,Yemen,4,0,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-09-24,Qatar,Bahrain,2,0,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-09-24,Solomon Islands,Vanuatu,3,3,MSG Prime Minister's Cup,Suva,Fiji,TRUE
+2026-09-24,Papua New Guinea,New Caledonia,1,2,MSG Prime Minister's Cup,Suva,Fiji,TRUE
+2026-09-25,Australia,Brazil,1,1,Friendly,Townsville,Australia,FALSE
+2026-09-25,India,Panama,1,1,Friendly,Bengaluru,India,FALSE
+2026-09-25,Italy,Belgium,0,2,UEFA Nations League,Rome,Italy,FALSE
+2026-09-25,Turkey,France,0,1,UEFA Nations League,İzmit,Turkey,FALSE
+2026-09-25,Georgia,Northern Ireland,0,1,UEFA Nations League,Tbilisi,Georgia,FALSE
+2026-09-25,Hungary,Ukraine,0,1,UEFA Nations League,Budapest,Hungary,FALSE
+2026-09-25,Poland,Bosnia and Herzegovina,0,0,UEFA Nations League,Warsaw,Poland,FALSE
+2026-09-25,Sweden,Romania,2,1,UEFA Nations League,Solna,Sweden,FALSE
+2026-09-25,Armenia,Latvia,2,0,UEFA Nations League,Yerevan,Armenia,FALSE
+2026-09-25,Montenegro,Cyprus,2,1,UEFA Nations League,Podgorica,Montenegro,FALSE
+2026-09-25,Niger,Lesotho,2,1,African Cup of Nations qualification,Accra,Ghana,TRUE
+2026-09-25,Morocco,Gabon,2,0,African Cup of Nations qualification,Rabat,Morocco,FALSE
+2026-09-25,Malawi,South Sudan,2,1,African Cup of Nations qualification,Lilongwe,Malawi,FALSE
+2026-09-25,Egypt,Angola,0,0,African Cup of Nations qualification,Cairo,Egypt,FALSE
+2026-09-25,Gambia,Somalia,2,1,African Cup of Nations qualification,Bakau,Gambia,FALSE
+2026-09-25,Burkina Faso,Benin,1,1,African Cup of Nations qualification,Ouagadougou,Burkina Faso,FALSE
+2026-09-25,Togo,Burundi,1,0,African Cup of Nations qualification,Lomé,Togo,FALSE
+2026-09-25,Algeria,Zambia,3,1,African Cup of Nations qualification,Tizi Ouzou,Algeria,FALSE
+2026-09-25,Mozambique,Senegal,1,1,African Cup of Nations qualification,Maputo,Mozambique,FALSE
+2026-09-25,Sudan,Ethiopia,1,0,African Cup of Nations qualification,Juba,South Sudan,TRUE
+2026-09-25,Rwanda,Liberia,3,1,African Cup of Nations qualification,Kigali,Rwanda,FALSE
+2026-09-25,Mali,Cape Verde,3,1,African Cup of Nations qualification,Bamako,Mali,FALSE
+2026-09-25,Tanzania,Guinea-Bissau,0,2,African Cup of Nations qualification,Unguja,Tanzania,FALSE
+2026-09-25,Nigeria,Madagascar,2,1,African Cup of Nations qualification,Uyo,Nigeria,FALSE
+2026-09-25,Honduras,Suriname,2,3,CONCACAF Nations League,Tegucigalpa,Honduras,FALSE
+2026-09-25,Jamaica,Guatemala,3,2,CONCACAF Nations League,Kingston,Jamaica,FALSE
+2026-09-25,El Salvador,Martinique,3,1,CONCACAF Nations League,San Salvador,El Salvador,FALSE
+2026-09-25,Bermuda,Guadeloupe,1,2,CONCACAF Nations League,Gros Islet,Saint Lucia,TRUE
+2026-09-25,Saint Lucia,Barbados,0,2,CONCACAF Nations League,Gros Islet,Saint Lucia,FALSE
+2026-09-25,Grenada,Cuba,0,3,CONCACAF Nations League,Basseterre,Saint Kitts and Nevis,TRUE
+2026-09-25,Saint Kitts and Nevis,Bonaire,2,1,CONCACAF Nations League,Basseterre,Saint Kitts and Nevis,FALSE
+2026-09-25,Bangladesh,Malaysia,0,3,FIFA ASEAN Cup,Jakarta,Indonesia,TRUE
+2026-09-25,Indonesia,Singapore,2,0,FIFA ASEAN Cup,Jakarta,Indonesia,FALSE
+2026-09-26,Canada,Chile,1,0,Friendly,Toronto,Canada,FALSE
+2026-09-26,Colombia,Mexico,1,1,Friendly,Baltimore,United States,TRUE
+2026-09-26,Cook Islands,Tahiti,1,3,Friendly,Matavera,Cook Islands,FALSE
+2026-09-26,United States,Peru,4,1,Friendly,Orlando,United States,FALSE
+2026-09-26,England,Spain,2,3,UEFA Nations League,London,England,FALSE
+2026-09-26,Czech Republic,Croatia,1,2,UEFA Nations League,Prague,Czech Republic,FALSE
+2026-09-26,Slovenia,Scotland,0,0,UEFA Nations League,Ljubljana,Slovenia,FALSE
+2026-09-26,North Macedonia,Switzerland,0,3,UEFA Nations League,Skopje,North Macedonia,FALSE
+2026-09-26,San Marino,Finland,0,7,UEFA Nations League,Serravalle,San Marino,FALSE
+2026-09-26,Albania,Belarus,2,0,UEFA Nations League,Tirana,Albania,FALSE
+2026-09-26,Faroe Islands,Kazakhstan,1,1,UEFA Nations League,Tórshavn,Faroe Islands,FALSE
+2026-09-26,Slovakia,Moldova,2,0,UEFA Nations League,Prešov,Slovakia,FALSE
+2026-09-26,Iceland,Estonia,1,1,UEFA Nations League,Reykjavík,Iceland,FALSE
+2026-09-26,Bulgaria,Luxembourg,1,2,UEFA Nations League,Plovdiv,Bulgaria,FALSE
+2026-09-26,South Africa,Guinea,2,1,African Cup of Nations qualification,Johannesburg,South Africa,FALSE
+2026-09-26,Kenya,Eritrea,1,1,African Cup of Nations qualification,Nairobi,Kenya,FALSE
+2026-09-26,Saint Vincent and the Grenadines,French Guiana,2,1,CONCACAF Nations League,Belmopan,Belize,TRUE
+2026-09-26,Belize,Sint Maarten,1,0,CONCACAF Nations League,Belmopan,Belize,FALSE
+2026-09-26,Montserrat,British Virgin Islands,3,0,CONCACAF Nations League,Providenciales,Turks and Caicos Islands,TRUE
+2026-09-26,Antigua and Barbuda,Anguilla,5,0,CONCACAF Nations League,North Sound,Antigua and Barbuda,FALSE
+2026-09-26,United States Virgin Islands,Saint Martin,2,0,CONCACAF Nations League,Upper Bethlehem,United States Virgin Islands,FALSE
+2026-09-26,Pakistan,Thailand,0,4,FIFA ASEAN Cup,Bandung,Indonesia,TRUE
+2026-09-26,Vietnam,Philippines,1,0,FIFA ASEAN Cup,Bandung,Indonesia,TRUE
+2026-09-26,Kuwait,Iraq,2,3,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-09-26,Saudi Arabia,Oman,3,0,Gulf Cup,Jeddah,Saudi Arabia,FALSE
+2026-09-27,Bolivia,Paraguay,0,2,Friendly,"Washington, D.C.",United States,TRUE
+2026-09-27,China,New Zealand,0,3,Friendly,Chongqing,China,FALSE
+2026-09-27,Jordan,Syria,1,1,Friendly,Amman,Jordan,FALSE
+2026-09-27,Malta,Liechtenstein,2,0,Friendly,Ta' Qali,Malta,FALSE
+2026-09-27,Seychelles,Sri Lanka,0,3,Friendly,Victoria,Seychelles,FALSE
+2026-09-27,Serbia,Netherlands,1,2,UEFA Nations League,Belgrade,Serbia,FALSE
+2026-09-27,Germany,Greece,0,1,UEFA Nations League,Augsburg,Germany,FALSE
+2026-09-27,Denmark,Wales,2,0,UEFA Nations League,Copenhagen,Denmark,FALSE
+2026-09-27,Norway,Portugal,1,2,UEFA Nations League,Oslo,Norway,FALSE
+2026-09-27,Austria,Kosovo,3,1,UEFA Nations League,Vienna,Austria,FALSE
+2026-09-27,Israel,Republic of Ireland,0,3,UEFA Nations League,Debrecen,Hungary,TRUE
+2026-09-27,Gibraltar,Andorra,0,0,UEFA Nations League,Gibraltar,Gibraltar,FALSE
+2026-09-27,Lithuania,Azerbaijan,1,1,UEFA Nations League,Kaunas,Lithuania,FALSE
+2026-09-27,Haiti,Costa Rica,2,0,CONCACAF Nations League,Kingston,Jamaica,TRUE
+2026-09-27,Curaçao,Nicaragua,6,1,CONCACAF Nations League,Willemstad,Curaçao,FALSE
+2026-09-27,Trinidad and Tobago,Dominican Republic,1,2,CONCACAF Nations League,Port of Spain,Trinidad and Tobago,FALSE
+2026-09-27,Guyana,Cayman Islands,2,0,CONCACAF Nations League,Roseau,Dominica,TRUE
+2026-09-27,Dominica,Puerto Rico,0,2,CONCACAF Nations League,Roseau,Dominica,FALSE
+2026-09-27,Hong Kong,Laos,4,0,FIFA ASEAN Challenge Cup,Kowloon,Hong Kong,FALSE
+2026-09-27,Cambodia,Myanmar,1,0,FIFA ASEAN Challenge Cup,Kowloon,Hong Kong,TRUE
+2026-09-27,Yemen,Qatar,0,1,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-09-27,Bahrain,United Arab Emirates,0,3,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-09-27,Vanuatu,New Caledonia,4,1,MSG Prime Minister's Cup,Suva,Fiji,TRUE
+2026-09-27,Fiji,Papua New Guinea,2,0,MSG Prime Minister's Cup,Suva,Fiji,FALSE
+2026-09-28,South Korea,Uruguay,1,4,Friendly,Seoul,South Korea,FALSE
+2026-09-28,Japan,Venezuela,2,1,Friendly,Hiroshima,Japan,FALSE
+2026-09-28,Kyrgyzstan,Maldives,5,0,Friendly,Bishkek,Kyrgyzstan,FALSE
+2026-09-28,Palestine,Tajikistan,4,2,Friendly,Chongqing,China,TRUE
+2026-09-28,Belgium,France,0,1,UEFA Nations League,Brussels,Belgium,FALSE
+2026-09-28,Turkey,Italy,1,4,UEFA Nations League,Bursa,Turkey,FALSE
+2026-09-28,Northern Ireland,Hungary,0,0,UEFA Nations League,Belfast,Northern Ireland,FALSE
+2026-09-28,Georgia,Ukraine,0,0,UEFA Nations League,Tbilisi,Georgia,FALSE
+2026-09-28,Sweden,Poland,3,1,UEFA Nations League,Solna,Sweden,FALSE
+2026-09-28,Romania,Bosnia and Herzegovina,2,4,UEFA Nations League,Bucharest,Romania,FALSE
+2026-09-28,Latvia,Cyprus,0,0,UEFA Nations League,Riga,Latvia,FALSE
+2026-09-28,Armenia,Montenegro,2,3,UEFA Nations League,Yerevan,Armenia,FALSE
+2026-09-28,Equatorial Guinea,Sierra Leone,1,0,African Cup of Nations qualification,Yaoundé,Cameroon,TRUE
+2026-09-28,Zimbabwe,DR Congo,1,2,African Cup of Nations qualification,Harare,Zimbabwe,FALSE
+2026-09-28,Central African Republic,Burkina Faso,0,1,African Cup of Nations qualification,Casablanca,Morocco,TRUE
+2026-09-28,Tunisia,Botswana,2,2,African Cup of Nations qualification,Radès,Tunisia,FALSE
+2026-09-28,Jamaica,Honduras,0,1,CONCACAF Nations League,Kingston,Jamaica,FALSE
+2026-09-28,Suriname,Martinique,2,1,CONCACAF Nations League,Paramaribo,Suriname,FALSE
+2026-09-28,Guatemala,El Salvador,6,0,CONCACAF Nations League,Guatemala City,Guatemala,FALSE
+2026-09-28,Guadeloupe,Barbados,2,2,CONCACAF Nations League,Gros Islet,Saint Lucia,TRUE
+2026-09-28,Saint Lucia,Bermuda,5,2,CONCACAF Nations League,Gros Islet,Saint Lucia,FALSE
+2026-09-28,Cuba,Bonaire,2,0,CONCACAF Nations League,Basseterre,Saint Kitts and Nevis,TRUE
+2026-09-28,Saint Kitts and Nevis,Grenada,3,0,CONCACAF Nations League,Basseterre,Saint Kitts and Nevis,FALSE
+2026-09-28,Singapore,Bangladesh,1,0,FIFA ASEAN Cup,Jakarta,Indonesia,TRUE
+2026-09-28,Indonesia,Malaysia,0,0,FIFA ASEAN Cup,Jakarta,Indonesia,FALSE
+2026-09-29,Australia,Brazil,2,4,Friendly,Brisbane,Australia,FALSE
+2026-09-29,Russia,Iran,2,0,Friendly,Kazan,Russia,FALSE
+2026-09-29,Mexico,Peru,1,1,Friendly,Harrison,United States,TRUE
+2026-09-29,United States,Chile,4,2,Friendly,St. Louis,United States,FALSE
+2026-09-29,Czech Republic,England,0,2,UEFA Nations League,Prague,Czech Republic,FALSE
+2026-09-29,Spain,Croatia,4,1,UEFA Nations League,Seville,Spain,FALSE
+2026-09-29,Scotland,Switzerland,0,3,UEFA Nations League,Glasgow,Scotland,FALSE
+2026-09-29,Slovenia,North Macedonia,2,0,UEFA Nations League,Ljubljana,Slovenia,FALSE
+2026-09-29,Finland,Belarus,0,0,UEFA Nations League,Helsinki,Finland,FALSE
+2026-09-29,San Marino,Albania,0,3,UEFA Nations League,Serravalle,San Marino,FALSE
+2026-09-29,Moldova,Faroe Islands,1,1,UEFA Nations League,Chișinău,Moldova,FALSE
+2026-09-29,Slovakia,Kazakhstan,2,1,UEFA Nations League,Košice,Slovakia,FALSE
+2026-09-29,Luxembourg,Iceland,0,3,UEFA Nations League,Luxembourg,Luxembourg,FALSE
+2026-09-29,Bulgaria,Estonia,0,0,UEFA Nations League,Plovdiv,Bulgaria,FALSE
+2026-09-29,Lesotho,Morocco,0,2,African Cup of Nations qualification,Bloemfontein,South Africa,TRUE
+2026-09-29,Gabon,Niger,2,0,African Cup of Nations qualification,Franceville,Gabon,FALSE
+2026-09-29,South Sudan,Egypt,0,5,African Cup of Nations qualification,Juba,South Sudan,FALSE
+2026-09-29,Ghana,Gambia,2,4,African Cup of Nations qualification,Accra,Ghana,FALSE
+2026-09-29,Somalia,Ivory Coast,0,2,African Cup of Nations qualification,Accra,Ghana,TRUE
+2026-09-29,Benin,Mauritania,2,1,African Cup of Nations qualification,Ebimpé,Ivory Coast,TRUE
+2026-09-29,Comoros,Namibia,1,0,African Cup of Nations qualification,Moroni,Comoros,FALSE
+2026-09-29,Congo,Cameroon,1,1,African Cup of Nations qualification,Brazzaville,Congo,FALSE
+2026-09-29,Uganda,Libya,1,0,African Cup of Nations qualification,Hoima,Uganda,FALSE
+2026-09-29,Burundi,Algeria,2,2,African Cup of Nations qualification,Bujumbura,Burundi,FALSE
+2026-09-29,Zambia,Togo,2,0,African Cup of Nations qualification,Ndola,Zambia,FALSE
+2026-09-29,Mozambique,Sudan,4,1,African Cup of Nations qualification,Maputo,Mozambique,FALSE
+2026-09-29,Ethiopia,Senegal,0,1,African Cup of Nations qualification,Bahir Dar,Ethiopia,FALSE
+2026-09-29,Cape Verde,Rwanda,1,2,African Cup of Nations qualification,Praia,Cape Verde,FALSE
+2026-09-29,Liberia,Mali,0,1,African Cup of Nations qualification,Monrovia,Liberia,FALSE
+2026-09-29,Guinea-Bissau,Nigeria,3,0,African Cup of Nations qualification,Bissau,Guinea-Bissau,FALSE
+2026-09-29,Madagascar,Tanzania,1,1,African Cup of Nations qualification,Antananarivo,Madagascar,FALSE
+2026-09-29,French Guiana,Sint Maarten,1,0,CONCACAF Nations League,Belmopan,Belize,TRUE
+2026-09-29,Belize,Saint Vincent and the Grenadines,0,1,CONCACAF Nations League,Belmopan,Belize,FALSE
+2026-09-29,Turks and Caicos Islands,British Virgin Islands,3,0,CONCACAF Nations League,Providenciales,Turks and Caicos Islands,FALSE
+2026-09-29,Anguilla,Aruba,0,2,CONCACAF Nations League,North Sound,Antigua and Barbuda,TRUE
+2026-09-29,United States Virgin Islands,Bahamas,3,1,CONCACAF Nations League,Saint Croix,United States Virgin Islands,FALSE
+2026-09-29,Philippines,Pakistan,2,2,FIFA ASEAN Cup,Bandung,Indonesia,TRUE
+2026-09-29,Thailand,Vietnam,2,0,FIFA ASEAN Cup,Bandung,Indonesia,TRUE
+2026-09-29,Saudi Arabia,Iraq,2,0,Gulf Cup,Jeddah,Saudi Arabia,FALSE
+2026-09-29,Oman,Kuwait,3,1,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-09-30,Argentina,Bolivia,4,0,Friendly,Córdoba,Argentina,FALSE
+2026-09-30,Lithuania,Andorra,3,0,Friendly,Kaunas,Lithuania,FALSE
+2026-09-30,Seychelles,Sri Lanka,0,2,Friendly,Victoria,Seychelles,FALSE
+2026-09-30,Eritrea,South Africa,0,5,African Cup of Nations qualification,Cairo,Egypt,TRUE
+2026-09-30,Hong Kong,Brunei,2,0,FIFA ASEAN Challenge Cup,Kowloon,Hong Kong,FALSE
+2026-09-30,Timor-Leste,Cambodia,2,2,FIFA ASEAN Challenge Cup,Kowloon,Hong Kong,TRUE
+2026-09-30,United Arab Emirates,Qatar,1,1,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-09-30,Bahrain,Yemen,2,5,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-09-30,Papua New Guinea,Solomon Islands,1,1,MSG Prime Minister's Cup,Suva,Fiji,TRUE
+2026-09-30,Fiji,New Caledonia,2,1,MSG Prime Minister's Cup,Suva,Fiji,FALSE
+2026-10-01,Uzbekistan,Syria,4,1,Friendly,Tashkent,Uzbekistan,FALSE
+2026-10-01,Cook Islands,Tahiti,3,2,Friendly,Matavera,Cook Islands,FALSE
+2026-10-01,Panama,New Zealand,1,1,Kirin Cup,Yokohama,Japan,TRUE
+2026-10-01,Japan,Ecuador,0,0,Kirin Cup,Yokohama,Japan,FALSE
+2026-10-01,Lebanon,Maldives,6,0,Friendly,Bishkek,Kyrgyzstan,TRUE
+2026-10-01,Germany,Serbia,2,0,UEFA Nations League,Munich,Germany,FALSE
+2026-10-01,Greece,Netherlands,2,2,UEFA Nations League,Thessaloniki,Greece,FALSE
+2026-10-01,Wales,Norway,2,1,UEFA Nations League,Cardiff,Wales,FALSE
+2026-10-01,Denmark,Portugal,2,4,UEFA Nations League,Copenhagen,Denmark,FALSE
+2026-10-01,Republic of Ireland,Austria,2,2,UEFA Nations League,Dublin,Republic of Ireland,FALSE
+2026-10-01,Israel,Kosovo,0,0,UEFA Nations League,Debrecen,Hungary,TRUE
+2026-10-01,Malta,Gibraltar,1,1,UEFA Nations League,Ta' Qali,Malta,FALSE
+2026-10-01,Azerbaijan,Liechtenstein,0,0,UEFA Nations League,Baku,Azerbaijan,FALSE
+2026-10-01,Guinea,Kenya,1,0,African Cup of Nations qualification,Conakry,Guinea,FALSE
+2026-10-01,Curaçao,Trinidad and Tobago,1,0,CONCACAF Nations League,Willemstad,Curaçao,FALSE
+2026-10-01,Dominican Republic,Haiti,1,4,CONCACAF Nations League,Santo Domingo,Dominican Republic,FALSE
+2026-10-01,Nicaragua,Costa Rica,0,3,CONCACAF Nations League,Managua,Nicaragua,FALSE
+2026-10-01,Dominica,Guyana,1,5,CONCACAF Nations League,Mayagüez,Puerto Rico,TRUE
+2026-10-01,Puerto Rico,Cayman Islands,3,0,CONCACAF Nations League,Mayagüez,Puerto Rico,FALSE
+2026-10-01,British Virgin Islands,Montserrat,0,2,CONCACAF Nations League,Providenciales,Turks and Caicos Islands,TRUE
+2026-10-01,Antigua and Barbuda,Anguilla,3,0,CONCACAF Nations League,North Sound,Antigua and Barbuda,FALSE
+2026-10-01,United States Virgin Islands,Saint Martin,0,5,CONCACAF Nations League,Saint Croix,United States Virgin Islands,FALSE
+2026-10-01,Indonesia,Bangladesh,9,2,FIFA ASEAN Cup,Jakarta,Indonesia,FALSE
+2026-10-01,Malaysia,Singapore,6,0,FIFA ASEAN Cup,Bandung,Indonesia,TRUE
+2026-10-02,China,Palestine,0,5,Friendly,Chongqing,China,FALSE
+2026-10-02,Mauritius,Sri Lanka,3,0,Friendly,Saint Pierre,Mauritius,FALSE
+2026-10-02,Colombia,Paraguay,0,1,Friendly,Harrison,United States,TRUE
+2026-10-02,DR Congo,Uganda,0,2,Friendly,Johannesburg,South Africa,TRUE
+2026-10-02,South Korea,Venezuela,0,0,Friendly,Ulsan,South Korea,FALSE
+2026-10-02,Belgium,Turkey,3,0,UEFA Nations League,Liège,Belgium,FALSE
+2026-10-02,France,Italy,1,1,UEFA Nations League,Paris,France,FALSE
+2026-10-02,Hungary,Georgia,1,0,UEFA Nations League,Budapest,Hungary,FALSE
+2026-10-02,Ukraine,Northern Ireland,0,3,UEFA Nations League,Trnava,Slovakia,TRUE
+2026-10-02,Bosnia and Herzegovina,Sweden,1,1,UEFA Nations League,Zenica,Bosnia and Herzegovina,FALSE
+2026-10-02,Poland,Romania,6,0,UEFA Nations League,Warsaw,Poland,FALSE
+2026-10-02,Cyprus,Armenia,2,0,UEFA Nations League,Nicosia,Cyprus,FALSE
+2026-10-02,Latvia,Montenegro,1,2,UEFA Nations League,Riga,Latvia,FALSE
+2026-10-02,Kazakhstan,Moldova,1,2,UEFA Nations League,Astana,Kazakhstan,FALSE
+2026-10-02,Faroe Islands,Slovakia,1,1,UEFA Nations League,Tórshavn,Faroe Islands,FALSE
+2026-10-02,Suriname,Guatemala,0,0,CONCACAF Nations League,Paramaribo,Suriname,FALSE
+2026-10-02,El Salvador,Jamaica,0,2,CONCACAF Nations League,San Salvador,El Salvador,FALSE
+2026-10-02,Martinique,Honduras,2,1,CONCACAF Nations League,Fort-de-France,Martinique,FALSE
+2026-10-02,Saint Lucia,Guadeloupe,3,0,CONCACAF Nations League,Bridgetown,Barbados,TRUE
+2026-10-02,Barbados,Bermuda,4,1,CONCACAF Nations League,Bridgetown,Barbados,FALSE
+2026-10-02,Saint Kitts and Nevis,Cuba,3,3,CONCACAF Nations League,Port of Spain,Trinidad and Tobago,TRUE
+2026-10-02,Bonaire,Grenada,2,3,CONCACAF Nations League,Port of Spain,Trinidad and Tobago,TRUE
+2026-10-02,Vietnam,Pakistan,4,2,FIFA ASEAN Cup,Jakarta,Indonesia,TRUE
+2026-10-02,Thailand,Philippines,1,2,FIFA ASEAN Cup,Bandung,Indonesia,TRUE
+2026-10-03,Argentina,Burkina Faso,7,0,Friendly,Buenos Aires,Argentina,FALSE
+2026-10-03,Canada,Peru,2,0,Friendly,Montreal,Canada,FALSE
+2026-10-03,India,Brazil,0,4,Friendly,Calcutta,India,FALSE
+2026-10-03,Russia,Namibia,6,0,Friendly,Ekaterinburg,Russia,FALSE
+2026-10-03,Ivory Coast,Cameroon,0,1,Friendly,Ebimpé,Ivory Coast,FALSE
+2026-10-03,United States,Mexico,3,0,Friendly,Glendale,United States,FALSE
+2026-10-03,Croatia,England,0,7,UEFA Nations League,Rijeka,Croatia,FALSE
+2026-10-03,Spain,Czech Republic,3,1,UEFA Nations League,Oviedo,Spain,FALSE
+2026-10-03,North Macedonia,Scotland,0,2,UEFA Nations League,Skopje,North Macedonia,FALSE
+2026-10-03,Switzerland,Slovenia,2,1,UEFA Nations League,Lucerne,Switzerland,FALSE
+2026-10-03,Finland,Albania,2,1,UEFA Nations League,Helsinki,Finland,FALSE
+2026-10-03,Belarus,San Marino,4,0,UEFA Nations League,Budapest,Hungary,TRUE
+2026-10-03,Iceland,Bulgaria,3,0,UEFA Nations League,Reykjavík,Iceland,FALSE
+2026-10-03,Estonia,Luxembourg,1,0,UEFA Nations League,Tallinn,Estonia,FALSE
+2026-10-03,Sint Maarten,Saint Vincent and the Grenadines,2,4,CONCACAF Nations League,Belmopan,Belize,TRUE
+2026-10-03,Belize,French Guiana,0,2,CONCACAF Nations League,Belmopan,Belize,FALSE
+2026-10-03,Hong Kong,Cambodia,2,0,FIFA ASEAN Challenge Cup,Kowloon,Hong Kong,FALSE
+2026-10-03,Saudi Arabia,Qatar,0,0,Gulf Cup,Jeddah,Saudi Arabia,FALSE
+2026-10-03,United Arab Emirates,Oman,1,0,Gulf Cup,Jeddah,Saudi Arabia,TRUE
+2026-10-03,Fiji,Vanuatu,1,0,MSG Prime Minister's Cup,Suva,Fiji,FALSE
+2026-10-04,Egypt,South Africa,0,1,Friendly,Cairo,Egypt,FALSE
+2026-10-04,Morocco,Mali,1,1,Friendly,Tangier,Morocco,FALSE
+2026-10-04,Kyrgyzstan,Lebanon,3,1,Friendly,Bishkek,Kyrgyzstan,FALSE
+2026-10-04,Senegal,Comoros,1,0,Friendly,Marseille,France,TRUE
+2026-10-04,Netherlands,Serbia,2,1,UEFA Nations League,Eindhoven,Netherlands,FALSE
+2026-10-04,Greece,Germany,0,0,UEFA Nations League,Thessaloniki,Greece,FALSE
+2026-10-04,Portugal,Norway,2,1,UEFA Nations League,Porto,Portugal,FALSE
+2026-10-04,Wales,Denmark,0,1,UEFA Nations League,Cardiff,Wales,FALSE
+2026-10-04,Kosovo,Austria,1,1,UEFA Nations League,Pristina,Kosovo,FALSE
+2026-10-04,Republic of Ireland,Israel,1,1,UEFA Nations League,Bačka Topola,Serbia,TRUE
+2026-10-04,Malta,Andorra,1,0,UEFA Nations League,Ta' Qali,Malta,FALSE
+2026-10-04,Azerbaijan,Lithuania,1,0,UEFA Nations League,Baku,Azerbaijan,FALSE
+2026-10-04,Trinidad and Tobago,Curaçao,1,1,CONCACAF Nations League,Port of Spain,Trinidad and Tobago,FALSE
+2026-10-04,Costa Rica,Haiti,2,0,CONCACAF Nations League,San José,Costa Rica,FALSE
+2026-10-04,Nicaragua,Dominican Republic,1,2,CONCACAF Nations League,Managua,Nicaragua,FALSE
+2026-10-04,Guyana,Dominica,8,1,CONCACAF Nations League,Mayagüez,Puerto Rico,TRUE
+2026-10-04,Puerto Rico,Cayman Islands,1,0,CONCACAF Nations League,Mayagüez,Puerto Rico,FALSE
+2026-10-04,Turks and Caicos Islands,British Virgin Islands,3,0,CONCACAF Nations League,Providenciales,Turks and Caicos Islands,FALSE
+2026-10-04,Aruba,Anguilla,3,2,CONCACAF Nations League,North Sound,Antigua and Barbuda,TRUE
+2026-10-05,Ecuador,Panama,1,1,Kirin Cup,Tokyo,Japan,TRUE
+2026-10-05,Japan,New Zealand,2,1,Kirin Cup,Tokyo,Japan,FALSE
+2026-10-05,Liechtenstein,Gibraltar,0,2,Friendly,Vaduz,Liechtenstein,FALSE
+2026-10-05,Rwanda,Kenya,0,0,Friendly,Kigali,Rwanda,FALSE
+2026-10-05,Mauritius,Sri Lanka,2,3,Friendly,Saint Pierre,Mauritius,FALSE
+2026-10-05,Uganda,DR Congo,1,1,Friendly,Johannesburg,South Africa,TRUE
+2026-10-05,France,Belgium,4,1,UEFA Nations League,Paris,France,FALSE
+2026-10-05,Italy,Turkey,3,1,UEFA Nations League,Bologna,Italy,FALSE
+2026-10-05,Northern Ireland,Georgia,0,0,UEFA Nations League,Belfast,Northern Ireland,FALSE
+2026-10-05,Ukraine,Hungary,1,2,UEFA Nations League,Trnava,Slovakia,TRUE
+2026-10-05,Bosnia and Herzegovina,Poland,1,0,UEFA Nations League,Zenica,Bosnia and Herzegovina,FALSE
+2026-10-05,Romania,Sweden,0,1,UEFA Nations League,Bucharest,Romania,FALSE
+2026-10-05,Cyprus,Latvia,2,1,UEFA Nations League,Nicosia,Cyprus,FALSE
+2026-10-05,Montenegro,Armenia,0,0,UEFA Nations League,Podgorica,Montenegro,FALSE
+2026-10-05,Guatemala,Suriname,1,0,CONCACAF Nations League,Guatemala City,Guatemala,FALSE
+2026-10-05,Martinique,El Salvador,1,1,CONCACAF Nations League,Fort-de-France,Martinique,FALSE
+2026-10-05,Honduras,Jamaica,1,1,CONCACAF Nations League,Tegucigalpa,Honduras,FALSE
+2026-10-05,Guadeloupe,Saint Lucia,0,1,CONCACAF Nations League,Bridgetown,Barbados,TRUE
+2026-10-05,Barbados,Bermuda,2,1,CONCACAF Nations League,Bridgetown,Barbados,FALSE
+2026-10-05,Cuba,Saint Kitts and Nevis,2,2,CONCACAF Nations League,Port of Spain,Trinidad and Tobago,TRUE
+2026-10-05,Grenada,Bonaire,1,4,CONCACAF Nations League,Port of Spain,Trinidad and Tobago,TRUE
+2026-10-05,Malaysia,Vietnam,1,0,FIFA ASEAN Cup,Jakarta,Indonesia,TRUE
+2026-10-05,Indonesia,Thailand,2,2,FIFA ASEAN Cup,Jakarta,Indonesia,FALSE
+2026-10-06,Algeria,Niger,2,1,Friendly,Tizi Ouzou,Algeria,FALSE
+2026-10-06,Argentina,Benin,3,0,Friendly,Buenos Aires,Argentina,FALSE
+2026-10-06,China,Tajikistan,0,1,Friendly,Chongqing,China,FALSE
+2026-10-06,Russia,Nigeria,3,3,Friendly,Nizhny Novgorod,Russia,FALSE
+2026-10-06,Colombia,Peru,2,0,Friendly,Miami Gardens,United States,TRUE
+2026-10-06,India,Uruguay,1,6,Friendly,Calcutta,India,FALSE
+2026-10-06,Jordan,Venezuela,0,0,Friendly,Amman,Jordan,FALSE
+2026-10-06,South Korea,Uzbekistan,2,0,Friendly,Yongin,South Korea,FALSE
+2026-10-06,Mexico,Chile,0,2,Friendly,Los Angeles,United States,TRUE
+2026-10-06,United States,Canada,1,0,Friendly,Saint Paul,United States,FALSE
+2026-10-06,England,Czech Republic,3,0,UEFA Nations League,London,England,FALSE
+2026-10-06,Croatia,Spain,1,2,UEFA Nations League,Split,Croatia,FALSE
+2026-10-06,Scotland,Slovenia,1,2,UEFA Nations League,Glasgow,Scotland,FALSE
+2026-10-06,Switzerland,North Macedonia,3,0,UEFA Nations League,Lucerne,Switzerland,FALSE
+2026-10-06,Albania,San Marino,2,1,UEFA Nations League,Tirana,Albania,FALSE
+2026-10-06,Belarus,Finland,1,0,UEFA Nations League,Budapest,Hungary,TRUE
+2026-10-06,Kazakhstan,Faroe Islands,2,2,UEFA Nations League,Astana,Kazakhstan,FALSE
+2026-10-06,Moldova,Slovakia,0,4,UEFA Nations League,Chișinău,Moldova,FALSE
+2026-10-06,Luxembourg,Bulgaria,0,2,UEFA Nations League,Luxembourg,Luxembourg,FALSE
+2026-10-06,Estonia,Iceland,0,0,UEFA Nations League,Tallinn,Estonia,FALSE
+2026-10-06,Angola,Malawi,3,1,African Cup of Nations qualification,Luanda,Angola,FALSE
+2026-10-06,Saint Vincent and the Grenadines,Sint Maarten,4,0,CONCACAF Nations League,Belmopan,Belize,TRUE
+2026-10-06,Belize,French Guiana,0,1,CONCACAF Nations League,Belmopan,Belize,FALSE
+2026-10-06,Turks and Caicos Islands,Montserrat,1,4,CONCACAF Nations League,Providenciales,Turks and Caicos Islands,FALSE
+2026-10-06,Antigua and Barbuda,Aruba,3,2,CONCACAF Nations League,North Sound,Antigua and Barbuda,FALSE
+2026-10-06,Saint Martin,Bahamas,6,0,CONCACAF Nations League,Saint Croix,United States Virgin Islands,TRUE
+2026-10-06,Saudi Arabia,United Arab Emirates,2,0,Gulf Cup,Jeddah,Saudi Arabia,FALSE
+2026-11-05,Bangladesh,Bhutan,1,0,SAFF Cup,Dhaka,Bangladesh,FALSE
+2026-11-05,Pakistan,India,2,3,SAFF Cup,Dhaka,Bangladesh,TRUE
+2026-11-08,Sri Lanka,Bhutan,2,2,SAFF Cup,Dhaka,Bangladesh,TRUE
+2026-11-08,Maldives,Pakistan,0,3,SAFF Cup,Dhaka,Bangladesh,TRUE
+2026-11-11,Bangladesh,Sri Lanka,4,0,SAFF Cup,Dhaka,Bangladesh,FALSE
+2026-11-11,India,Maldives,1,0,SAFF Cup,Dhaka,Bangladesh,TRUE
+2026-11-11,Vietnam,Taiwan,2,0,VFF Cup,Ninh Bình,Vietnam,FALSE
+2026-11-12,Guyana,Cayman Islands,6,0,CONCACAF Nations League,Georgetown,Guyana,FALSE
+2026-11-12,Guadeloupe,Barbados,3,0,CONCACAF Nations League,Le Gosier,Guadeloupe,FALSE
+2026-11-12,Cuba,Bonaire,7,1,CONCACAF Nations League,Havana,Cuba,FALSE
+2026-11-12,Curaçao,Panama,0,0,CONCACAF Nations League,Willemstad,Curaçao,FALSE
+2026-11-12,Malta,Eswatini,1,1,Friendly,Ta' Qali,Malta,FALSE
+2026-11-12,New Zealand,India,5,0,Friendly,Auckland,New Zealand,FALSE
+2026-11-12,Lithuania,Suriname,0,0,Friendly,Kaunas,Lithuania,FALSE
+2026-11-12,Uzbekistan,Russia,2,3,Friendly,Tashkent,Uzbekistan,FALSE
+2026-11-12,Turkey,Belgium,1,2,UEFA Nations League,Izmir,Turkey,FALSE
+2026-11-12,Italy,France,3,1,UEFA Nations League,Milan,Italy,FALSE
+2026-11-12,England,Croatia,2,1,UEFA Nations League,London,England,FALSE
+2026-11-12,Czech Republic,Spain,0,2,UEFA Nations League,Prague,Czech Republic,FALSE
+2026-11-12,Albania,Finland,2,0,UEFA Nations League,Tirana,Albania,FALSE
+2026-11-12,San Marino,Belarus,0,2,UEFA Nations League,Serravalle,San Marino,FALSE
+2026-11-12,Montenegro,Latvia,2,1,UEFA Nations League,Podgorica,Montenegro,FALSE
+2026-11-12,Armenia,Cyprus,1,1,UEFA Nations League,Yerevan,Armenia,FALSE
+2026-11-12,Ghana,Somalia,2,0,African Cup of Nations qualification,Sekondi-Takoradi,Ghana,FALSE
+2026-11-12,Ivory Coast,Gambia,2,1,African Cup of Nations qualification,Bouaké,Ivory Coast,FALSE
+2026-11-12,Guinea,Eritrea,2,1,African Cup of Nations qualification,Conakry,Guinea,FALSE
+2026-11-12,DR Congo,Sierra Leone,3,1,African Cup of Nations qualification,Kinshasa,DR Congo,FALSE
+2026-11-12,Equatorial Guinea,Zimbabwe,0,0,African Cup of Nations qualification,Yaoundé,Cameroon,TRUE
+2026-11-12,Benin,Central African Republic,4,1,African Cup of Nations qualification,Cotonou,Benin,FALSE
+2026-11-12,Cameroon,Namibia,2,0,African Cup of Nations qualification,Douala,Cameroon,FALSE
+2026-11-12,Senegal,Sudan,4,1,African Cup of Nations qualification,Dakar,Senegal,FALSE
+2026-11-12,Madagascar,Guinea-Bissau,1,1,African Cup of Nations qualification,Meknes,Morocco,TRUE
+2026-11-13,Puerto Rico,Dominica,4,2,CONCACAF Nations League,Georgetown,Guyana,TRUE
+2026-11-13,Bermuda,Saint Lucia,1,2,CONCACAF Nations League,Le Gosier,Guadeloupe,TRUE
+2026-11-13,Grenada,Saint Kitts and Nevis,3,2,CONCACAF Nations League,Havana,Cuba,TRUE
+2026-11-13,Guatemala,Canada,2,3,CONCACAF Nations League,Guatemala City,Guatemala,FALSE
+2026-11-13,Argentina,Uruguay,1,2,Friendly,Buenos Aires,Argentina,FALSE
+2026-11-13,Colombia,Chile,1,0,Friendly,Cali,Colombia,FALSE
+2026-11-13,Singapore,Paraguay,1,4,The Kallang Football Series,Kallang,Singapore,FALSE
+2026-11-13,Ecuador,Costa Rica,2,0,Friendly,Quito,Ecuador,FALSE
+2026-11-13,Kuwait,Syria,3,0,Friendly,Kuwait City,Kuwait,FALSE
+2026-11-13,Peru,Bolivia,2,0,Friendly,Lima,Peru,FALSE
+2026-11-13,Tahiti,Cook Islands,4,0,Friendly,Faa'a,Tahiti,FALSE
+2026-11-13,Qatar,Australia,0,3,Friendly,Doha,Qatar,FALSE
+2026-11-13,Saudi Arabia,South Korea,3,2,Friendly,Al Rayyan,Qatar,TRUE
+2026-11-13,United Arab Emirates,Honduras,3,1,Friendly,Abu Dhabi,United Arab Emirates,FALSE
+2026-11-13,Netherlands,Greece,7,0,UEFA Nations League,Amsterdam,Netherlands,FALSE
+2026-11-13,Serbia,Germany,1,3,UEFA Nations League,Belgrade,Serbia,FALSE
+2026-11-13,Scotland,North Macedonia,2,1,UEFA Nations League,Glasgow,Scotland,FALSE
+2026-11-13,Slovenia,Switzerland,0,0,UEFA Nations League,Ljubljana,Slovenia,FALSE
+2026-11-13,Slovakia,Faroe Islands,2,2,UEFA Nations League,Košice,Slovakia,FALSE
+2026-11-13,Moldova,Kazakhstan,2,1,UEFA Nations League,Chișinău,Moldova,FALSE
+2026-11-13,Luxembourg,Estonia,0,1,UEFA Nations League,Luxembourg,Luxembourg,FALSE
+2026-11-13,Bulgaria,Iceland,0,5,UEFA Nations League,Plovdiv,Bulgaria,FALSE
+2026-11-13,Andorra,Gibraltar,2,0,UEFA Nations League,Encamp,Andorra,FALSE
+2026-11-13,Liechtenstein,Azerbaijan,0,1,UEFA Nations League,Vaduz,Liechtenstein,FALSE
+2026-11-13,Gabon,Lesotho,2,0,African Cup of Nations qualification,Franceville,Gabon,FALSE
+2026-11-13,Morocco,Niger,5,1,African Cup of Nations qualification,Casablanca,Morocco,FALSE
+2026-11-13,Egypt,Malawi,5,0,African Cup of Nations qualification,Cairo,Egypt,FALSE
+2026-11-13,South Africa,Kenya,2,2,African Cup of Nations qualification,Johannesburg,South Africa,FALSE
+2026-11-13,Burkina Faso,Mauritania,1,0,African Cup of Nations qualification,Ouagadougou,Burkina Faso,FALSE
+2026-11-13,Comoros,Congo,0,0,African Cup of Nations qualification,Moroni,Comoros,FALSE
+2026-11-13,Tunisia,Libya,0,2,African Cup of Nations qualification,Sfax,Tunisia,FALSE
+2026-11-13,Zambia,Burundi,1,1,African Cup of Nations qualification,Ndola,Zambia,FALSE
+2026-11-13,Mozambique,Ethiopia,0,1,African Cup of Nations qualification,Maputo,Mozambique,FALSE
+2026-11-13,Cape Verde,Liberia,4,2,African Cup of Nations qualification,Praia,Cape Verde,FALSE
+2026-11-13,Mali,Rwanda,3,2,African Cup of Nations qualification,Bamako,Mali,FALSE
+2026-11-13,Nigeria,Tanzania,3,1,African Cup of Nations qualification,Uyo,Nigeria,FALSE
+2026-11-13,Iraq,Lebanon,0,0,Basra International Tournament,Basra,Iraq,FALSE
+2026-11-14,Japan,Brazil,3,2,The Kallang Football Series,Kallang,Singapore,TRUE
+2026-11-14,Sint Maarten,French Guiana,1,5,CONCACAF Nations League,Kingstown,Saint Vincent and the Grenadines,TRUE
+2026-11-14,Saint Vincent and the Grenadines,Belize,1,0,CONCACAF Nations League,Kingstown,Saint Vincent and the Grenadines,FALSE
+2026-11-14,United States,Haiti,6,0,CONCACAF Nations League,Miami,United States,FALSE
+2026-11-14,Jamaica,Mexico,3,2,CONCACAF Nations League,Kingston,Jamaica,FALSE
+2026-11-14,Bahrain,Yemen,3,1,Friendly,Zhaoqing,China,TRUE
+2026-11-14,China,Malaysia,2,0,Friendly,Guangzhou,China,FALSE
+2026-11-14,Norway,Wales,3,1,UEFA Nations League,Oslo,Norway,FALSE
+2026-11-14,Portugal,Denmark,1,4,UEFA Nations League,Braga,Portugal,FALSE
+2026-11-14,Northern Ireland,Ukraine,1,0,UEFA Nations League,Belfast,Northern Ireland,FALSE
+2026-11-14,Georgia,Hungary,0,2,UEFA Nations League,Tbilisi,Georgia,FALSE
+2026-11-14,Kosovo,Israel,0,0,UEFA Nations League,Pristina,Kosovo,FALSE
+2026-11-14,Austria,Republic of Ireland,1,0,UEFA Nations League,Linz,Austria,FALSE
+2026-11-14,Sweden,Bosnia and Herzegovina,3,2,UEFA Nations League,Solna,Sweden,FALSE
+2026-11-14,Romania,Poland,2,1,UEFA Nations League,Bucharest,Romania,FALSE
+2026-11-14,Angola,South Sudan,2,0,African Cup of Nations qualification,Talatona,Angola,FALSE
+2026-11-14,Uganda,Botswana,1,1,African Cup of Nations qualification,Hoima,Uganda,FALSE
+2026-11-14,Algeria,Togo,1,0,African Cup of Nations qualification,Tizi Ouzou,Algeria,FALSE
+2026-11-14,Bangladesh,Pakistan,0,1,SAFF Cup,Dhaka,Bangladesh,FALSE
+2026-11-14,India,Bhutan,2,1,SAFF Cup,Dhaka,Bangladesh,TRUE
+2026-11-14,Oman,Tajikistan,0,1,King's Cup,Sisaket,Thailand,TRUE
+2026-11-14,Thailand,Brunei,6,0,King's Cup,Sisaket,Thailand,FALSE
+2026-11-14,Taiwan,Kyrgyzstan,0,3,VFF Cup,Ninh Bình,Vietnam,TRUE
+2026-11-14,Iran,Palestine,2,0,Basra International Tournament,Basra,Iraq,TRUE
+2026-11-14,Basque Country,Venezuela,1,0,Friendly,Bilbao,Spain,FALSE
+2026-11-15,Panama,Curaçao,2,0,CONCACAF Nations League,Panama City,Panama,FALSE
+2026-11-15,New Zealand,India,3,0,Friendly,Christchurch,New Zealand,FALSE
+2026-11-15,Suriname,Eswatini,4,0,Friendly,Den Bosch,Netherlands,TRUE
+2026-11-15,Belgium,Italy,4,1,UEFA Nations League,Brussels,Belgium,FALSE
+2026-11-15,France,Turkey,2,1,UEFA Nations League,Bordeaux,France,FALSE
+2026-11-15,Croatia,Czech Republic,2,1,UEFA Nations League,Osijek,Croatia,FALSE
+2026-11-15,Spain,England,2,3,UEFA Nations League,Madrid,Spain,FALSE
+2026-11-15,Belarus,Albania,0,2,UEFA Nations League,Budapest,Hungary,TRUE
+2026-11-15,Finland,San Marino,7,2,UEFA Nations League,Helsinki,Finland,FALSE
+2026-11-15,Cyprus,Montenegro,1,4,UEFA Nations League,Limassol,Cyprus,FALSE
+2026-11-15,Latvia,Armenia,0,0,UEFA Nations League,Riga,Latvia,FALSE
+2026-11-16,Tahiti,Cook Islands,3,3,Friendly,Faa'a,Tahiti,FALSE
+2026-11-16,Guyana,Puerto Rico,4,2,CONCACAF Nations League,Georgetown,Guyana,FALSE
+2026-11-16,Guadeloupe,Bermuda,4,1,CONCACAF Nations League,Le Gosier,Guadeloupe,FALSE
+2026-11-16,Cuba,Grenada,9,0,CONCACAF Nations League,Havana,Cuba,FALSE
+2026-11-16,Canada,Guatemala,4,1,CONCACAF Nations League,Toronto,Canada,FALSE
+2026-11-16,Andorra,Azerbaijan,1,3,Friendly,Encamp,Andorra,FALSE
+2026-11-16,Germany,Netherlands,5,0,UEFA Nations League,Berlin,Germany,FALSE
+2026-11-16,Greece,Serbia,1,0,UEFA Nations League,Volos,Greece,FALSE
+2026-11-16,North Macedonia,Slovenia,0,3,UEFA Nations League,Skopje,North Macedonia,FALSE
+2026-11-16,Switzerland,Scotland,4,0,UEFA Nations League,St. Gallen,Switzerland,FALSE
+2026-11-16,Faroe Islands,Moldova,1,0,UEFA Nations League,Tórshavn,Faroe Islands,FALSE
+2026-11-16,Kazakhstan,Slovakia,2,2,UEFA Nations League,Astana,Kazakhstan,FALSE
+2026-11-16,Iceland,Luxembourg,3,0,UEFA Nations League,Reykjavík,Iceland,FALSE
+2026-11-16,Estonia,Bulgaria,2,1,UEFA Nations League,Tallinn,Estonia,FALSE
+2026-11-16,Gibraltar,Malta,1,1,UEFA Nations League,Gibraltar,Gibraltar,FALSE
+2026-11-16,Lithuania,Liechtenstein,2,1,UEFA Nations League,Kaunas,Lithuania,FALSE
+2026-11-16,Ghana,Somalia,1,0,African Cup of Nations qualification,Sekondi-Takoradi,Ghana,FALSE
+2026-11-16,Eritrea,Guinea,1,3,African Cup of Nations qualification,Cairo,Egypt,TRUE
+2026-11-16,Zimbabwe,Equatorial Guinea,3,0,African Cup of Nations qualification,Harare,Zimbabwe,FALSE
+2026-11-16,Central African Republic,Benin,0,1,African Cup of Nations qualification,Douala,Cameroon,TRUE
+2026-11-16,Namibia,Cameroon,0,3,African Cup of Nations qualification,Gaborone,Botswana,TRUE
+2026-11-16,Sudan,Senegal,2,4,African Cup of Nations qualification,Juba,South Sudan,TRUE
+2026-11-17,Russia,Venezuela,2,0,Friendly,Krasnodar,Russia,FALSE
+2026-11-17,Singapore,Brazil,0,7,The Kallang Football Series,Kallang,Singapore,FALSE
+2026-11-17,Japan,Paraguay,1,2,The Kallang Football Series,Kallang,Singapore,TRUE
+2026-11-17,United Arab Emirates,Syria,4,2,Friendly,Al Ain,United Arab Emirates,FALSE
+2026-11-17,Dominica,Cayman Islands,5,0,CONCACAF Nations League,Georgetown,Guyana,TRUE
+2026-11-17,Saint Lucia,Barbados,2,0,CONCACAF Nations League,Le Gosier,Guadeloupe,TRUE
+2026-11-17,Saint Kitts and Nevis,Bonaire,3,2,CONCACAF Nations League,Havana,Cuba,TRUE
+2026-11-17,Belize,Sint Maarten,1,2,CONCACAF Nations League,Kingstown,Saint Vincent and the Grenadines,TRUE
+2026-11-17,Saint Vincent and the Grenadines,French Guiana,0,1,CONCACAF Nations League,Kingstown,Saint Vincent and the Grenadines,FALSE
+2026-11-17,Mexico,Jamaica,1,0,CONCACAF Nations League,Guadalupe,Mexico,FALSE
+2026-11-17,United States,Haiti,2,0,CONCACAF Nations League,Cincinnati,United States,FALSE
+2026-11-17,Argentina,Costa Rica,7,0,Friendly,Córdoba,Argentina,FALSE
+2026-11-17,Chile,Colombia,0,0,Friendly,Santiago,Chile,FALSE
+2026-11-17,Uruguay,Dominican Republic,5,0,Friendly,Maldonado,Uruguay,FALSE
+2026-11-17,China,Bahrain,2,2,Friendly,Zhaoqing,China,FALSE
+2026-11-17,Ecuador,Bolivia,2,0,Friendly,Guayaquil,Ecuador,FALSE
+2026-11-17,Jordan,Australia,2,0,Friendly,Doha,Qatar,TRUE
+2026-11-17,Kuwait,Honduras,0,2,Friendly,Kuwait City,Kuwait,FALSE
+2026-11-17,Malaysia,Yemen,2,1,Friendly,Zhaoqing,China,TRUE
+2026-11-17,Qatar,South Korea,0,1,Friendly,Doha,Qatar,FALSE
+2026-11-17,Saudi Arabia,Uzbekistan,1,2,Friendly,Al Rayyan,Qatar,TRUE
+2026-11-17,Wales,Portugal,2,3,UEFA Nations League,Cardiff,Wales,FALSE
+2026-11-17,Denmark,Norway,2,3,UEFA Nations League,Copenhagen,Denmark,FALSE
+2026-11-17,Hungary,Northern Ireland,1,1,UEFA Nations League,Budapest,Hungary,FALSE
+2026-11-17,Ukraine,Georgia,1,0,UEFA Nations League,Košice,Slovakia,TRUE
+2026-11-17,Republic of Ireland,Kosovo,3,0,UEFA Nations League,Dublin,Republic of Ireland,FALSE
+2026-11-17,Israel,Austria,1,1,UEFA Nations League,Debrecen,Hungary,TRUE
+2026-11-17,Bosnia and Herzegovina,Romania,2,1,UEFA Nations League,Zenica,Bosnia and Herzegovina,FALSE
+2026-11-17,Poland,Sweden,1,1,UEFA Nations League,Wrocław,Poland,FALSE
+2026-11-17,Lesotho,Gabon,2,1,African Cup of Nations qualification,Polokwane,South Africa,TRUE
+2026-11-17,Morocco,Niger,1,0,African Cup of Nations qualification,Rabat,Morocco,FALSE
+2026-11-17,Malawi,Egypt,0,0,African Cup of Nations qualification,Lilongwe,Malawi,FALSE
+2026-11-17,South Sudan,Angola,0,1,African Cup of Nations qualification,Juba,South Sudan,FALSE
+2026-11-17,Gambia,Ivory Coast,2,2,African Cup of Nations qualification,Bakau,Gambia,FALSE
+2026-11-17,Kenya,South Africa,1,2,African Cup of Nations qualification,Nairobi,Kenya,FALSE
+2026-11-17,Sierra Leone,DR Congo,1,1,African Cup of Nations qualification,El Jadida,Morocco,TRUE
+2026-11-17,Mauritania,Burkina Faso,1,3,African Cup of Nations qualification,Nouakchott,Mauritania,FALSE
+2026-11-17,Congo,Comoros,0,1,African Cup of Nations qualification,Brazzaville,Congo,FALSE
+2026-11-17,Libya,Tunisia,1,1,African Cup of Nations qualification,Tripoli,Libya,FALSE
+2026-11-17,Botswana,Uganda,1,1,African Cup of Nations qualification,Gaborone,Botswana,FALSE
+2026-11-17,Burundi,Zambia,1,1,African Cup of Nations qualification,Bujumbura,Burundi,FALSE
+2026-11-17,Togo,Algeria,3,0,African Cup of Nations qualification,Lomé,Togo,FALSE
+2026-11-17,Ethiopia,Mozambique,0,1,African Cup of Nations qualification,Bahir Dar,Ethiopia,FALSE
+2026-11-17,Liberia,Cape Verde,2,0,African Cup of Nations qualification,Monrovia,Liberia,FALSE
+2026-11-17,Rwanda,Mali,0,2,African Cup of Nations qualification,Kigali,Rwanda,FALSE
+2026-11-17,Tanzania,Nigeria,0,0,African Cup of Nations qualification,Unguja,Tanzania,FALSE
+2026-11-17,Guinea-Bissau,Madagascar,2,0,African Cup of Nations qualification,Bissau,Guinea-Bissau,FALSE
+2026-11-17,Oman,Brunei,7,0,King's Cup,Sisaket,Thailand,TRUE
+2026-11-17,Thailand,Tajikistan,3,0,King's Cup,Sisaket,Thailand,FALSE
+2026-11-17,Vietnam,Kyrgyzstan,1,2,VFF Cup,Ninh Bình,Vietnam,FALSE
+2026-11-17,Lebanon,Palestine,0,0,Basra International Tournament,Basra,Iraq,TRUE
+2026-11-17,Iraq,Iran,1,1,Basra International Tournament,Basra,Iraq,FALSE

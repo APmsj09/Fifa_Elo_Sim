@@ -230,6 +230,7 @@ TEAM_HISTORY = {}
 ADVANCED_TEAM_DATA = {} 
 AVG_GOALS = 2.91
 calculated_hfa = 0.0
+RAW_RESULTS_DF = None
 
 # The 48 Teams of World Cup 2026 (Fully Qualified)
 WC_TEAMS = [
@@ -949,6 +950,9 @@ def _initialize_engine_impl():
     # 3. Ensure scores are integers
     results_df = results_df.astype({'home_score': int, 'away_score': int})
 
+    global RAW_RESULTS_DF
+    RAW_RESULTS_DF = results_df.copy()
+
     # HFA CALC
     non_neutral = results_df[results_df['neutral'] == False]
     h_wins = len(non_neutral[non_neutral['home_score'] > non_neutral['away_score']])
@@ -1510,6 +1514,114 @@ def sim_match(t1, t2, knockout=False):
     winner = t1 if random.random() < np.clip(win_chance, 0.40, 0.60) else t2
     return winner, g1, g2, 'pks'
 
+
+def predict_match_distribution(t1, t2, knockout=False, reps=2000):
+    """
+    Fast vectorized mirror of sim_match() for backtest match replay and H2H audits.
+    Returns 90-min 1X2 probs, Over 2.5, BTTS, expected goals, and (if knockout) advance probs.
+    """
+    t1 = get_slug(t1)
+    t2 = get_slug(t2)
+    p1 = TEAM_PRECOMPUTE.get(t1)
+    p2 = TEAM_PRECOMPUTE.get(t2)
+
+    if not p1 or not p2:
+        return {
+            'p_h': 1/3, 'p_d': 1/3, 'p_a': 1/3,
+            'p_adv_h': 0.5, 'p_adv_a': 0.5, 'p_et': 0.0,
+            'exp_g1': 1.2, 'exp_g2': 1.2, 'p_over25': 0.5, 'p_btts': 0.5, 'p_cs': 0.5
+        }
+
+    pace = (p1['pace'] + p2['pace']) / 2.0
+    intensity = 0.9 if knockout else 1.0
+    total_match_goals = AVG_GOALS * pace * intensity * ENGINE_SETTINGS.get('goal_scale', 1.0)
+    dr = p1['elo'] - p2['elo']
+
+    active_divisor = 700.0 * ENGINE_SETTINGS.get('knockout_parity', 1.0) if knockout else 620.0
+    win_prob = 1.0 / (10.0 ** (-dr / active_divisor) + 1.0)
+    ratio = max(0.08, min(20.0, win_prob / max(0.001, (1.0 - win_prob))))
+
+    elo_lam1 = (total_match_goals / 2.0) * (ratio ** 0.5)
+    elo_lam2 = (total_match_goals / 2.0) / (ratio ** 0.5)
+
+    stat_lam1 = (total_match_goals / 2.0) * p1['xg_coeff'] * p2['xga_coeff']
+    stat_lam2 = (total_match_goals / 2.0) * p2['xg_coeff'] * p1['xga_coeff']
+
+    def_check_1 = min(1.0, p2['xga_coeff'] ** 0.5)
+    def_check_2 = min(1.0, p1['xga_coeff'] ** 0.5)
+
+    lam1 = max(0.1, (elo_lam1 * 0.65 * def_check_1) + (stat_lam1 * 0.35))
+    lam2 = max(0.1, (elo_lam2 * 0.65 * def_check_2) + (stat_lam2 * 0.35))
+
+    lam1 *= (1.0 + max(0.0, 0.15 - p1['vol']) * 0.1)
+    lam2 *= (1.0 + max(0.0, 0.15 - p2['vol']) * 0.1)
+
+    vol_scale = ENGINE_SETTINGS.get('volatility_scale', 1.0)
+
+    def roll_vec(l, v, c, is_ko, n):
+        active_vol = (v * (1.35 - (c * 0.35)) * vol_scale) if is_ko else (v * vol_scale)
+        if active_vol > 0:
+            l_arr = np.random.gamma(1.0 / active_vol, l * active_vol, size=n)
+        else:
+            l_arr = np.full(n, l)
+        return np.random.poisson(np.maximum(0.05, l_arr))
+
+    g1 = roll_vec(lam1, p1['vol'], p1['composure'], knockout, reps)
+    g2 = roll_vec(lam2, p2['vol'], p2['composure'], knockout, reps)
+
+    p_h = float(np.mean(g1 > g2))
+    p_d = float(np.mean(g1 == g2))
+    p_a = float(np.mean(g2 > g1))
+
+    g1_final = g1.copy()
+    g2_final = g2.copy()
+    p_adv_h = p_h + 0.5 * p_d
+    p_et = 0.0
+
+    if knockout:
+        draw_mask = (g1 == g2)
+        n_draws = int(np.sum(draw_mask))
+        p_et = n_draws / reps
+        adv_h = (g1 > g2).copy()
+
+        if n_draws > 0:
+            et1 = roll_vec(lam1 * 0.33, p1['vol'], p1['composure'], True, n_draws)
+            et2 = roll_vec(lam2 * 0.33, p2['vol'], p2['composure'], True, n_draws)
+            g1_final[draw_mask] += et1
+            g2_final[draw_mask] += et2
+
+            et_win_h = et1 > et2
+            et_draw = et1 == et2
+            adv_sub = et_win_h.copy()
+
+            n_pk = int(np.sum(et_draw))
+            if n_pk > 0:
+                sens = ENGINE_SETTINGS.get('shootout_sensitivity', 0.5)
+                pk_chance = float(np.clip(
+                    0.5 + (dr / 3500.0) * sens + ((p1['composure'] - p2['composure']) * 0.05) * sens,
+                    0.40, 0.60
+                ))
+                adv_sub[et_draw] = np.random.random(n_pk) < pk_chance
+
+            adv_h[draw_mask] = adv_sub
+
+        p_adv_h = float(np.mean(adv_h))
+
+    return {
+        'p_h': p_h,
+        'p_d': p_d,
+        'p_a': p_a,
+        'p_adv_h': p_adv_h,
+        'p_adv_a': 1.0 - p_adv_h,
+        'p_et': p_et,
+        'exp_g1': float(np.mean(g1_final)),
+        'exp_g2': float(np.mean(g2_final)),
+        'p_over25': float(np.mean((g1_final + g2_final) >= 3)),
+        'p_btts': float(np.mean((g1_final > 0) & (g2_final > 0))),
+        'p_cs': float(np.mean((g1_final == 0) | (g2_final == 0)))
+    }
+
+
 def run_simulation(verbose=False, quiet=False, fast_mode=False, finalized_slots=None):
     structured_groups = {} if not fast_mode else None
     structured_bracket = [] if not fast_mode else None
@@ -1697,38 +1809,246 @@ def run_simulation(verbose=False, quiet=False, fast_mode=False, finalized_slots=
         "group_matches": group_matches_log
     }
 
-def get_historical_elo(cutoff_date='2022-11-20'):
-    results_df = load_data()[0]
-    if results_df is None or 'date' not in results_df.columns: return {}
+def sync_engine_settings_from_ui():
+    """Reads all simulation tuning sliders from the DOM into ENGINE_SETTINGS and returns elo_weight_pct."""
+    try:
+        elo_weight_pct = float(js.document.getElementById("slider-elo-weight").value) / 100.0
+    except Exception:
+        elo_weight_pct = 0.57
 
-    results_df['date'] = pd.to_datetime(results_df['date'], errors='coerce')
-    results_df = results_df.dropna(subset=['date'])
-    results_df = results_df.sort_values('date')
-    historic_df = results_df[results_df['date'] < pd.to_datetime(cutoff_date)]
+    try:
+        goal_scale = float(js.document.getElementById("slider-goal-scale").value) / 100.0
+    except Exception:
+        goal_scale = 1.0
 
+    try:
+        knockout_parity = float(js.document.getElementById("slider-knockout-parity").value) / 100.0
+    except Exception:
+        knockout_parity = 1.0
+
+    try:
+        volatility_scale = float(js.document.getElementById("slider-volatility-scale").value) / 100.0
+    except Exception:
+        volatility_scale = 1.0
+
+    try:
+        shootout_sensitivity = float(js.document.getElementById("slider-shootout-sensitivity").value) / 100.0
+    except Exception:
+        shootout_sensitivity = 0.5
+
+    ENGINE_SETTINGS.update({
+        'goal_scale': goal_scale,
+        'knockout_parity': knockout_parity,
+        'volatility_scale': volatility_scale,
+        'shootout_sensitivity': shootout_sensitivity
+    })
+    return elo_weight_pct
+
+
+def build_historical_snapshot(cutoff_date='2026-06-11', elo_weight_override=None):
+    """
+    Leak-free Time Machine Snapshot.
+    Strictly filters out all matches on/after `cutoff_date`, recomputes HFA, Elo,
+    off/def ratings, pace, volatility, composure, and builds a clean TEAM_PRECOMPUTE dict.
+    Also extracts any actual World Cup matches found in results.csv during the tournament window.
+    """
+    df = RAW_RESULTS_DF
+    if df is None:
+        results_df, _, df_names, _, _, _ = load_data()
+        if results_df is None or 'date' not in results_df.columns:
+            return {}, {}, None
+        name_map = dict(zip(df_names['old_name'], df_names['new_name'])) if (df_names is not None and 'old_name' in df_names.columns) else {}
+        results_df['date'] = pd.to_datetime(results_df['date'], errors='coerce')
+        results_df = results_df.dropna(subset=['date', 'home_score', 'away_score', 'neutral'])
+        results_df['home_team'] = results_df['home_team'].replace(name_map).apply(get_slug)
+        results_df['away_team'] = results_df['away_team'].replace(name_map).apply(get_slug)
+        results_df = results_df.astype({'home_score': int, 'away_score': int})
+        df = results_df
+
+    cutoff_dt = pd.to_datetime(cutoff_date)
+    tourney_end = cutoff_dt + pd.Timedelta(days=45)
+
+    # 1. Extract actual World Cup matches (for Match-by-Match Replay Audit if present in results.csv)
+    t_lower = df['tournament'].astype(str).str.lower()
+    wc_mask = (
+        (df['date'] >= cutoff_dt) &
+        (df['date'] <= tourney_end) &
+        (t_lower.str.contains('world cup', na=False)) &
+        (~t_lower.str.contains('qualification', na=False))
+    )
+    actual_wc_matches = df[wc_mask].sort_values('date', kind='mergesort').copy()
+
+    # 2. Strictly slice pre-tournament matches
+    historic_df = df[df['date'] < cutoff_dt].sort_values('date')
+    if historic_df.empty:
+        return {}, {}, actual_wc_matches
+
+    # 3. Data-driven HFA strictly before cutoff
+    non_neutral = historic_df[historic_df['neutral'] == False]
+    if len(non_neutral) > 0:
+        h_win_prob = max(0.01, min(0.99, len(non_neutral[non_neutral['home_score'] > non_neutral['away_score']]) / len(non_neutral)))
+        hist_hfa = round(-400 * math.log10(1.0 / h_win_prob - 1.0))
+    else:
+        hist_hfa = 100
+
+    # Rolling windows mirrored to live engine (5-year relevance, 12-year pace)
+    latest_date = historic_df['date'].max()
+    relevance_cutoff = cutoff_dt - pd.DateOffset(years=5)
+    pace_cutoff = cutoff_dt - pd.DateOffset(years=12)
+
+    INITIAL_RATING = 1200.0
+    all_teams = set(historic_df['home_team']).union(set(historic_df['away_team']))
     team_elo = {}
-    INITIAL_RATING = 1200
-    
-    for _, row in historic_df.iterrows():
-        h = row['home_team'].lower().strip()
-        a = row['away_team'].lower().strip()
-        hs, as_ = row['home_score'], row['away_score']
-        
+    ko_exp_weighted = {t: 0.0 for t in all_teams}
+    recent_residuals = {t: [] for t in all_teams}
+
+    # 4. Fast single-pass Elo calculation (exact same 400-divisor math as live engine)
+    for h, a, hs, as_, tourney, neutral, date in zip(
+        historic_df['home_team'], historic_df['away_team'],
+        historic_df['home_score'], historic_df['away_score'],
+        historic_df['tournament'], historic_df['neutral'], historic_df['date']
+    ):
         rh = team_elo.get(h, INITIAL_RATING)
         ra = team_elo.get(a, INITIAL_RATING)
-        
-        gd = abs(hs - as_)
-        k = get_k_factor(row['tournament'], gd, h, a)
-        
-        dr = rh - ra + (100 if not row['neutral'] else 0)
-        we = 1 / (10**(-dr/500) + 1)
-        W = 1 if hs > as_ else (0 if as_ > hs else 0.5)
-        
-        change = k * (W - we)
+
+        dr = rh - ra + (hist_hfa if not neutral else 0)
+        we_h = 1.0 / (10.0 ** (-dr / 400.0) + 1.0)
+        W_h = 1.0 if hs > as_ else (0.5 if hs == as_ else 0.0)
+
+        k = get_k_factor(tourney, abs(hs - as_), h, a)
+        change = k * (W_h - we_h)
+
+        if date > relevance_cutoff:
+            t_str = str(tourney).lower()
+            is_wc = 'world cup' in t_str and 'qualification' not in t_str
+            is_cont = any(x in t_str for x in ['copa américa', 'euro', 'african cup', 'asian cup', 'gold cup']) and 'qualification' not in t_str
+            if is_wc or is_cont:
+                w_rec = calculate_recency_weight(date, latest_date)
+                ko_exp_weighted[h] += w_rec
+                ko_exp_weighted[a] += w_rec
+
+            w_imp = calculate_recency_weight(date, latest_date) * get_match_importance(tourney, date)
+            recent_residuals[h].append((w_imp, (W_h - we_h) ** 2))
+            recent_residuals[a].append((w_imp, ((1.0 - W_h) - (1.0 - we_h)) ** 2))
+
         team_elo[h] = rh + change
         team_elo[a] = ra - change
 
-    return team_elo
+    # 5. Pre-cutoff Off / Def ratings (5-year window)
+    recent_df = historic_df[historic_df['date'] > relevance_cutoff]
+    avg_goals_global = (recent_df['home_score'].mean() + recent_df['away_score'].mean()) / 2.0 if len(recent_df) > 0 else 1.25
+    agg = {t: {'gf': 0.0, 'ga': 0.0, 'eff': 0.0, 'opp_elo': 0.0} for t in all_teams}
+
+    for h, a, hs, as_, tourney, date in zip(
+        recent_df['home_team'], recent_df['away_team'],
+        recent_df['home_score'], recent_df['away_score'],
+        recent_df['tournament'], recent_df['date']
+    ):
+        w = calculate_recency_weight(date, latest_date) * get_match_importance(tourney, date)
+        h_e = team_elo.get(h, INITIAL_RATING)
+        a_e = team_elo.get(a, INITIAL_RATING)
+
+        agg[h]['gf'] += hs * w
+        agg[h]['ga'] += as_ * w
+        agg[h]['eff'] += w
+        agg[h]['opp_elo'] += a_e * w
+
+        agg[a]['gf'] += as_ * w
+        agg[a]['ga'] += hs * w
+        agg[a]['eff'] += w
+        agg[a]['opp_elo'] += h_e * w
+
+    # 6. Pre-cutoff Pace Factor (12-year window, single pass)
+    pace_df = historic_df[historic_df['date'] > pace_cutoff]
+    pace_global_avg = (pace_df['home_score'].mean() + pace_df['away_score'].mean()) / 2.0 if len(pace_df) > 0 else 1.25
+    pace_sum = {t: 0.0 for t in all_teams}
+    pace_cnt = {t: 0 for t in all_teams}
+
+    for h, a, hs, as_ in zip(pace_df['home_team'], pace_df['away_team'], pace_df['home_score'], pace_df['away_score']):
+        p_val = (hs + as_) / (pace_global_avg * 2.0)
+        pace_sum[h] += p_val
+        pace_cnt[h] += 1
+        pace_sum[a] += p_val
+        pace_cnt[a] += 1
+
+    active_elos = list(team_elo.values())
+    global_elo_mean = sum(active_elos) / len(active_elos) if active_elos else 1500.0
+    REGRESSION_DUMMY_GAMES = 6.0
+
+    elo_weight_pct = sync_engine_settings_from_ui()
+    if elo_weight_override is not None:
+        elo_weight_pct = float(elo_weight_override)
+    talent_weight_pct = 1.0 - elo_weight_pct
+
+    hist_stats = {}
+    hist_precompute = {}
+
+    for t in all_teams:
+        elo_val = team_elo.get(t, INITIAL_RATING)
+        a_d = agg[t]
+        denom = a_d['eff'] + REGRESSION_DUMMY_GAMES
+        raw_gf_avg = (a_d['gf'] + REGRESSION_DUMMY_GAMES * avg_goals_global) / denom
+        raw_ga_avg = (a_d['ga'] + REGRESSION_DUMMY_GAMES * avg_goals_global) / denom
+
+        avg_opp_elo = (a_d['opp_elo'] / a_d['eff']) if a_d['eff'] > 0 else global_elo_mean
+        weighted_opp_elo = (avg_opp_elo * a_d['eff'] + global_elo_mean * REGRESSION_DUMMY_GAMES) / denom
+        diff_ratio = weighted_opp_elo / global_elo_mean
+
+        sos_w = np.clip(diff_ratio ** 2.0, 0.4, 1.6)
+        adj_off = max(0.05, (raw_gf_avg / avg_goals_global) * sos_w)
+        adj_def = max(0.05, (raw_ga_avg / avg_goals_global) / sos_w)
+
+        elo_ratio = elo_val / global_elo_mean
+        elo_off = np.clip(elo_ratio ** 1.2, 0.5, 2.5)
+        elo_def = np.clip(1.0 / (elo_ratio ** 1.2), 0.5, 2.5)
+
+        off_val = float(np.clip(np.exp(0.45 * np.log(adj_off) + 0.55 * np.log(elo_off)), 0.5, 2.2))
+        def_val = float(np.clip(np.exp(0.45 * np.log(adj_def) + 0.55 * np.log(elo_def)), 0.5, 2.2))
+
+        if recent_residuals[t]:
+            v_num = sum(w * r for w, r in recent_residuals[t])
+            v_den = sum(w for w, r in recent_residuals[t])
+            vol_val = float(np.clip(v_num / v_den, 0.05, 0.18))
+        else:
+            vol_val = 0.15
+
+        pace_val = (pace_sum[t] / pace_cnt[t]) if pace_cnt[t] >= 5 else 1.0
+        ko_val = ko_exp_weighted.get(t, 0.0)
+
+        hist_stats[t] = {
+            'elo': elo_val,
+            'off': off_val,
+            'def': def_val,
+            'pace_factor': pace_val,
+            'volatility': vol_val,
+            'ko_exp_weighted': ko_val,
+            'fifa_rank': FIFA_RANKINGS.get(t, 999)
+        }
+
+        if talent_weight_pct > 0.001:
+            talent = TEAM_TALENT.get(t, {'talent_score': 64.0})
+            raw_rating = talent.get('talent_score', 70.0)
+            talent_elo = 1000.0 + (raw_rating - 60.0) * 40.0
+            blended_elo = (elo_val * elo_weight_pct) + (talent_elo * talent_weight_pct)
+        else:
+            blended_elo = elo_val
+
+        hist_precompute[t] = {
+            'elo': blended_elo,
+            'xg_coeff': off_val,
+            'xga_coeff': def_val,
+            'pace': pace_val,
+            'vol': vol_val,
+            'composure': float(np.clip(ko_val / 10.0, 0.0, 1.0))
+        }
+
+    return hist_stats, hist_precompute, actual_wc_matches
+
+
+def get_historical_elo(cutoff_date='2026-06-11'):
+    """Backwards-compatible wrapper returning pure pre-tournament Elo dict."""
+    hist_stats, _, _ = build_historical_snapshot(cutoff_date, elo_weight_override=1.0)
+    return {t: s['elo'] for t, s in hist_stats.items()}
 
 WC_2022_GROUPS = {
     'A': ['qatar', 'ecuador', 'senegal', 'netherlands'],
