@@ -1116,7 +1116,8 @@ def build_tuning_advice(res, replay_res, compare_res=None, compare_replay=None, 
     if replay_res is not None:
         g_diff = replay_res['pred_gpg'] - replay_res['act_gpg']
         if abs(g_diff) > 0.25:
-            rec_scale = int(round((replay_res['act_gpg'] / max(0.5, replay_res['pred_gpg'])) * 100))
+            cur_scale = sim.ENGINE_SETTINGS.get('goal_scale', 1.0)
+            rec_scale = int(round((replay_res['act_gpg'] / max(0.5, replay_res['pred_gpg'])) * cur_scale * 100))
             bullets.append(
                 f"<b>⚽ Goal Environment Drift:</b> Predicted <b>{replay_res['pred_gpg']:.2f}</b> goals/match vs. <b>{replay_res['act_gpg']:.2f}</b> actual. "
                 f"Setting <b>Goal Environment</b> near <b>{rec_scale}%</b> aligns scoring volume."
