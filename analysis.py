@@ -416,7 +416,10 @@ def evaluate_backtest(counts, final_pairs, sim_count, t_data, pure_elos, active_
         ll = ll_sum / n_teams
         ll_base = ll_base_sum / n_teams
 
-        top_k_pred = {x[0] for x in sorted(team_probs, key=lambda x: x[1], reverse=True)[:k_slots]}
+        if key == 'grp_1st':
+            top_k_pred = {max(g_teams, key=lambda t: counts[t]['grp_1st']) for g_teams in slug_groups.values()}
+        else:
+            top_k_pred = {x[0] for x in sorted(team_probs, key=lambda x: x[1], reverse=True)[:k_slots]}
         hits = len(top_k_pred.intersection(act))
 
         if key in bracket_weights:
@@ -556,7 +559,9 @@ def evaluate_backtest(counts, final_pairs, sim_count, t_data, pure_elos, active_
         })
 
     team_rows.sort(key=lambda r: (r['act_order'], -r['win'], -r['expected_rounds']))
-    top_surprises = sorted(team_rows, key=lambda r: r['delta'], reverse=True)[:5]
+    top_contenders = set(sorted_win[:6])
+    cinderella_pool = [r for r in team_rows if r['slug'] not in top_contenders and r['actual_rounds'] >= 1]
+    top_surprises = sorted(cinderella_pool, key=lambda r: r['delta'], reverse=True)[:5]
     top_flops = sorted(team_rows, key=lambda r: r['delta'])[:5]
 
     return {
@@ -1733,6 +1738,7 @@ async def run_all_eras_backtest(event):
             rps_s = f"{rep['grp_rps']:.4f}" if rep else "—"
             acc_s = f"{rep['grp_acc_1x2']:.1f}%" if rep else "—"
             ko_s = f"{rep['ko_acc']:.1f}%" if rep else "—"
+            gpg_s = f"{rep['pred_gpg']:.2f} / {rep['act_gpg']:.2f}" if rep else "—"
             g_col = "#10b981" if ev['grade'].startswith("A") else ("#3b82f6" if ev['grade'] == "B" else "#f59e0b")
             rows_html += f"""
             <tr>
@@ -1745,6 +1751,7 @@ async def run_all_eras_backtest(event):
                 <td style="font-weight:700; color:#8b5cf6;">{rps_s}</td>
                 <td>{acc_s}</td>
                 <td>{ko_s}</td>
+                <td style="white-space:nowrap;">{gpg_s}</td>
             </tr>
             """
 
@@ -1767,6 +1774,7 @@ async def run_all_eras_backtest(event):
                         <th>Group RPS ↓</th>
                         <th>Group 1X2 ↑</th>
                         <th>KO Adv ↑</th>
+                        <th>Goals/g (Pred/Act)</th>
                     </tr>
                 </thead>
                 <tbody>{rows_html}</tbody>

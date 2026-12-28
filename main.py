@@ -144,9 +144,9 @@ def apply_engine_settings(event=None):
 def reset_engine_settings(event=None):
     try:
         settings = [
-            ('slider-goal-scale', 'goal-scale-val', '100'),
+            ('slider-goal-scale', 'goal-scale-val', '115'),
             ('slider-knockout-parity', 'knockout-parity-val', '100'),
-            ('slider-volatility-scale', 'volatility-scale-val', '100'),
+            ('slider-volatility-scale', 'volatility-scale-val', '110'),
             ('slider-shootout-sensitivity', 'shootout-sensitivity-val', '50')
         ]
         for slider_id, label_id, default_value in settings:

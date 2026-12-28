@@ -320,9 +320,9 @@ TEAM_TALENT = {}
 TEAM_FORMATIONS = {}
 
 ENGINE_SETTINGS = {
-    'goal_scale': 1.0,
+    'goal_scale': 1.15,
     'knockout_parity': 1.0,
-    'volatility_scale': 1.0,
+    'volatility_scale': 1.10,
     'shootout_sensitivity': 0.5
 }
 
